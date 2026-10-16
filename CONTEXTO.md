@@ -173,7 +173,7 @@ Dos marcas bajo un mismo dominio, identidades separadas por públicos distintos:
 > - Recordar: WhatsApp a Akahl (permiso tarjetas Catalogue/Club) + verificar
 >   Overview pegado + aclarar año de inicio de Catalogue (2025 vs 2026).
 
-1. Llenar la URL de Upwork en `src/data/site.js` (GitHub ✅ hecho 29-sep; LinkedIn llega con la tarea 3)
+1. ✅ HECHO (16-oct): URL real de Upwork en `src/data/site.js` (botón del sitio → perfil público en vivo; solo queda LinkedIn, que llega con la tarea 3)
 2. ✅ TODO HECHO: buzón `kleeders@vividstudio.dev` creado y probado (1-oct) + 2FA del Gmail personal YA ESTABA ACTIVO desde 11-ene-2025 (descubierto 15-oct; 2 llaves de acceso + teléfono 2FA 0424-1739462 registrado; sugerencia menor: agregar teléfono de RECUPERACIÓN, 1 min)
 3. **Crear LinkedIn** registrado CON `kleeders@vividstudio.dev` (Gmail personal como correo de recuperación; con ImprovMX las notificaciones llegan solas al Gmail) → URL personalizada `linkedin.com/in/kleedersortiz` → perfil EN INGLÉS: titular propuesto "Software & IoT Developer · I build end-to-end products: hardware, API, web & mobile", about espejo del portafolio, experiencias (Founder Vivid Studio / Web Developer Akahl / Content Editor Akahl), UCAB 2018–2026, skills top 3 fijadas (Full-Stack, IoT, REST APIs), "Open to work" activado, foto headshot (fondo liso, luz frontal) → URL final a `site.js`. Los textos los redacta Claude. Tiempo total: 1-2h, no más
 4. Configurar el perfil de GitHub: nombre "Kleeders Ortiz" + avatar + bio con link al portafolio + repo de perfil (Kleeders2002/Kleeders2002 con README) + pinner PharmaMonitorAPI/Web/App, Akahl-Cataloge, AkahlClub, VividStudio + README profesional en cada repo (la tesis trae capturas listas en los Apéndices H/I)
