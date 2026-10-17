@@ -63,6 +63,7 @@ Activa la campanita (job alerts) en las 4 — los posts te llegan solos al corre
 - ✅ Sin llamada obligatoria (o "async friendly")
 
 **NO-GO — pasa de largo (aunque pague bonito):**
+- ❌ **"Avg hourly rate paid" del cliente < $10/hr** (nuevo criterio 17-oct): cliente 4.9★ puede ser igualmente migajero — confianza y generosidad son datos separados. Un $30 fixed por "complex project" + historial $4/hr = ambigüedad de precio a propósito
 - ❌ Payment unverified + cliente sin historial + proyecto grande (trampa clásica)
 - ❌ "Expert/Senior, 5+ años de agencia" — tu perfil dice graduating 2026; ese job no es tuyo todavía
 - ❌ $5–10/hr o "lowest budget wins" — tu regla: **nunca $5**, atrae al peor cliente
