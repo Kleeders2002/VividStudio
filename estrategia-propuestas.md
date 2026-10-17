@@ -8,6 +8,15 @@
 
 ## 1. La cuota exacta: **5 propuestas/semana — 1 por día laborable (Lun–Vie)**
 
+> **CLARIFICACIÓN (17-oct): el 1/día es PISO, no jaula.** Los jobs del foso
+> (IoT/Arduino/sensores) no respetan horarios: si aparecen 2-3 frescos con
+> <10 propuestas en una misma mañana, se disparan TODOS ese día. La cuota
+> promedia la semana; el foso la rompe cuando aparece.
+> **Regla de escalado con datos:** semana 1 = 5 propuestas de calidad →
+> si generan ≥2 conversaciones, semana 2 escala a 2/día con recarga de $15
+> (con evidencia, no con ansias). Si generan 0 conversaciones, NO escalar:
+> arreglar rifle (tabla de síntomas, sección 7).
+
 Por qué 5 y no 20:
 
 - **Calidad > volumen** (consenso 2026): las propuestas genéricas rociadas no convierten; Upwork corta ~10-15% y el spray quema connects.
