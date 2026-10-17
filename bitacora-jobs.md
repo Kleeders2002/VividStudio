@@ -11,6 +11,7 @@
 - **Entrega ofrecida:** 2-3 días · script Python + YouTube Data API v3 → plays/views + IDs a CSV/JSON · pide API key al cliente
 - **Estados posibles:** Submitted → Viewed → Interview (avisar a Claude YA) → Declined → Hired
 - **Regla:** follow-up único a los 4-5 días SOLO si el job sigue abierto
+- **17-oct:** confirmada viva ("already submitted") · propuestas del job crecieron a 15-20 (está entre las primeras 15) · cliente HIREÓ 2 en el post (llena cupos con varios y elige — puede cerrar sin aviso) · visto por última vez ayer · follow-up posible: 21-22 oct
 
 ## 👁️ WATCHLIST (guardados — re-revisar)
 
