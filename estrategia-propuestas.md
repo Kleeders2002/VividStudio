@@ -99,6 +99,19 @@ Cada **10 propuestas** → media hora de análisis:
 
 Una reseña vale más que $500: multiplica la tasa de respuesta de TODO lo que venga después. El primer contrato se cobra barato a propósito (20-30% bajo tarifa) porque lo que compras con él es la reseña, no los $150.
 
+## 8b. Timeline proyectado (17-oct — revisar y actualizar cuando cada hito caiga)
+
+| Hito | 🚀 Optimista | ✅ Base | 🐢 Lento |
+|---|---|---|---|
+| 1ª respuesta/conversación | 20-24 oct | 26 oct – 4 nov | 10-15 nov |
+| 1er contrato | 27 oct – 2 nov | 5 – 19 nov | 25 nov – 5 dic |
+| ⭐ 1ª reseña | 27 oct – 3 nov (vía YouTube API) | 20 – 27 nov | Dic |
+| 1er buen cliente ($300+) | Dic 2026 | Dic – Ene 2027 | Feb |
+| $1,000/mes de ritmo | Feb 2027 | Mar – Abr 2027 | Jun-Jul |
+| Buenos clientes estables | Mar 2027 | Abr – Jun 2027 | 2do sem 2027 |
+
+Reglas del timeline: la reseña es el multiplicador (cada 2-3 reseñas → subir tarifa $15→$20→$25-30) · lo que corre la tabla a la derecha es proponer <5/sem, no responder chats el mismo día, o aceptar jobs de migajas · cada hito que caiga se actualiza aquí con fecha real.
+
 ## 9. Fuente de estos números
 
 - Costo por propuesta 2026: 6–16 connects, $0.90–$2.40 (GigRadar, datos de 280 agencias)
