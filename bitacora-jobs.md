@@ -38,6 +38,7 @@
 | 17-oct | IP cam dev task (Ucrania) | ❌ | 30+ hrs/sem 3-6 meses · location Ukraine · post y cliente muertos hace 5 días · 12% hire rate · $25 gastados/25 jobs · war-tech (sensibilidades propias) |
 | 17-oct | App payment integration React Native | ❌ | $5 fijo · cliente con $5 gastados en su vida |
 | 17-oct | X (Twitter) Scraping (QAT) | ❌ | Descripción VACÍA (rayitas) · cliente 1.0★ · reseña pública del anterior: "Failed to pay me for all work completed" ($2,276) · LECCIÓN: leer siempre "Client's recent history" antes de aplicar |
+| 17-oct | Teach me how to use a Github repository $20 (US) | ❌ | El entregable es ENSEÑAR EN VIVO (inglés hablado sin guion — contra estrategia) · $20 con "looking for lowest rates" (declarado) · off-positioning: reseña diría "me ayudó a instalar un tool" |
 
 ## 📊 Contador
 
