@@ -1,0 +1,45 @@
+# Bitácora de scouting — jobs evaluados (se actualiza cada ronda)
+
+> Cada job evaluado con el checklist queda aquí: veredicto, razón y estado.
+> Los SAVED con condiciones se re-revisan. Los EN VUELO se persiguen.
+
+## 🎯 EN VUELO (esperando respuesta)
+
+### Propuesta #1 — "I need developer experienced in Youtube music API or Youtube API"
+- **Enviada:** 16-oct-2026 (~12:00pm) · 11 connects · bid $25 fijo (recibe $22.50)
+- **Cliente:** US (Lewes DE) · 4.99★/54 reseñas · $17K gastados · 74 hires · 98 jobs · cuenta desde dic-2020 · activo (vio el post 33 min antes de aplicar)
+- **Entrega ofrecida:** 2-3 días · script Python + YouTube Data API v3 → plays/views + IDs a CSV/JSON · pide API key al cliente
+- **Estados posibles:** Submitted → Viewed → Interview (avisar a Claude YA) → Declined → Hired
+- **Regla:** follow-up único a los 4-5 días SOLO si el job sigue abierto
+
+## 👁️ WATCHLIST (guardados — re-revisar)
+
+### "App Developer for Completion and Enhancement" (Massivo, app nocturna Venezuela)
+- **$1,000 fijo · español · mercado VE · <5 propuestas** — PERO: payment NO verificado, cuenta creada el mismo día (17-oct), 0% hire rate, scope "ongoing" ambiguo, 2 invites sin respuesta
+- **Re-revisar si:** el cliente verifica su método de pago → entonces re-evaluar completo (podría ser el mejor job de la semana)
+- Guardado ❤️ el 17-oct
+
+### Cliente-quina de QA (Chipre) 🇨🇾
+- 4.9★ · 157 jobs · **100% hire rate** · $48K gastados · 436 hires · 16 open jobs · busca gente en Venezuela
+- El job de QA Tester ($450) era NO-GO (QA ≠ posicionamiento dev + 8 ya entrevistando)
+- **Vigilar sus open jobs:** si publica UNO dev/API/automatización → GO inmediato con cliente probado
+
+## ❌ DESCARTADOS (no re-evaluar salvo cambio mayor)
+
+| Fecha | Job | Veredicto | Razón |
+|---|---|---|---|
+| 16-oct | Frontend design AI project (PAN) | ❌ | Cliente 3.5★ · 3-6 meses 30h/sem · skills de diseño · verificar contenido del sitio antes de asociar nombre |
+| 16-oct | CRM audit and test (UK) | ❌ | 50+ propuestas · $0 gastados · sin rating · el post decía "Hi henri" (tiene dueño) |
+| 16-oct | Expert Full Stack AI SaaS | ❌ | Presupuesto $5 — regla de oro |
+| 17-oct | Electronics Product Dev $30 (GBR) | ❌ | $30 fixed por "complex project" + avg pagado $4/hr + scope excede lo defendible (production ≠ prototipo con módulos) |
+| 17-oct | Female Tech Lead $100 (US) | ❌ | Solo mujeres (no es el segmento) + Pakistan + $100 fijo ongoing para Tech Lead = offshoring |
+| 17-oct | QA Tester Venezuela $450 (Chipre) | ❌ → WATCHLIST cliente | QA ≠ posicionamiento + 8 entrevistando; cliente ELITE → vigilado arriba |
+| 17-oct | Lending platform $70 (CHE) | ❌ | $7-7.5/hr bajo el piso ($10.5-12) · exige llamadas · deadline 26-oct imposible · cliente 0 reseñas de 9 días |
+| 17-oct | IP cam dev task (Ucrania) | ❌ | 30+ hrs/sem 3-6 meses · location Ukraine · post y cliente muertos hace 5 días · 12% hire rate · $25 gastados/25 jobs · war-tech (sensibilidades propias) |
+| 17-oct | App payment integration React Native | ❌ | $5 fijo · cliente con $5 gastados en su vida |
+
+## 📊 Contador
+
+- **Propuestas enviadas:** 1 (meta semanal: 5 · semana del 16-oct: viernes feriado parcial, cuenta la #1)
+- **Conects:** 104 (tras propuesta #1 y badge) · badge Availability cuesta 14/sem — revisar su ROI el 30-oct
+- **Evaluados:** 11 · **GO:** 1 · **Watchlist:** 2
