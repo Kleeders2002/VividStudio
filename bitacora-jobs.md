@@ -22,7 +22,7 @@
 ### Cliente-quina de QA (Chipre) 🇨🇾
 - 4.9★ · 157 jobs · **100% hire rate** · $48K gastados · 436 hires · 16 open jobs · busca gente en Venezuela
 - El job de QA Tester ($450) era NO-GO (QA ≠ posicionamiento dev + 8 ya entrevistando)
-- **Vigilar sus open jobs:** si publica UNO dev/API/automatización → GO inmediato con cliente probado
+- **17-oct — PATRÓN DECODIFICADO:** su segundo open job (Web Scraping & Lead Enrichment, $8-25/hr) también es data/QA a migajas, posteado hace 3 semanas y sin mirarlo desde entonces. Su modelo = volumen de roles datos/QA a ~$10.86/hr promedio. **Vigilancia pasa a modo pasivo:** si publica un job DEV real → GO; mientras tanto, cero connects en sus posts
 
 ## ❌ DESCARTADOS (no re-evaluar salvo cambio mayor)
 
@@ -40,6 +40,7 @@
 | 17-oct | X (Twitter) Scraping (QAT) | ❌ | Descripción VACÍA (rayitas) · cliente 1.0★ · reseña pública del anterior: "Failed to pay me for all work completed" ($2,276) · LECCIÓN: leer siempre "Client's recent history" antes de aplicar |
 | 17-oct | Teach me how to use a Github repository $20 (US) | ❌ | El entregable es ENSEÑAR EN VIVO (inglés hablado sin guion — contra estrategia) · $20 con "looking for lowest rates" (declarado) · off-positioning: reseña diría "me ayudó a instalar un tool" |
 | 17-oct | "Mod games using AI" / "Use AI to combine games" ×2 $50 (US, Salem — MISMO cliente de la tutoría GitHub) | ❌ FLAG as inappropriate | Infracción de copyright: mods de juegos de consola (Nintendo/Sony) con ROMs de sitios de descarga + comercial ongoing · brief fantasía ("Claude vibecode and recompile" un binario PS2) · patrón del cliente: $19 por hire en toda su carrera — TODOS sus posts heredan el filtro migajero |
+| 17-oct | Web Scraping & Lead Enrichment $8-25/hr (Chipre — la quina) | ❌ | Post fósil (3 semanas sin verlo el cliente) · 50+ propuestas · 10 entrevistando · scraping/lead-gen ≠ dev · confirma el modelo del cliente: datos/QA a ~$10.86/hr |
 
 ## 📊 Contador
 
