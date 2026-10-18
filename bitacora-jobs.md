@@ -43,9 +43,13 @@
 | 17-oct | "Mod games using AI" / "Use AI to combine games" ×2 $50 (US, Salem — MISMO cliente de la tutoría GitHub) | ❌ FLAG as inappropriate | Infracción de copyright: mods de juegos de consola (Nintendo/Sony) con ROMs de sitios de descarga + comercial ongoing · brief fantasía ("Claude vibecode and recompile" un binario PS2) · patrón del cliente: $19 por hire en toda su carrera — TODOS sus posts heredan el filtro migajero |
 | 17-oct | Web Scraping & Lead Enrichment $8-25/hr (Chipre — la quina) | ❌ | Post fósil (3 semanas sin verlo el cliente) · 50+ propuestas · 10 entrevistando · scraping/lead-gen ≠ dev · confirma el modelo del cliente: datos/QA a ~$10.86/hr |
 | 17-oct | Laravel & React SaaS $25-47/hr (India, 0 historial) | ❌ | Laravel ∉ stack defendible · 30+h/sem × 6+ meses Expert (compromiso full-time imposible ahora) · **señal nueva: 30 invites mandados, 28 sin respuesta** — el mercado ya votó en contra del job |
+| 18-oct | Fix a Small Bug in React $30 (India) | ❌ | $30 fijo bajo la banda · **$60 gastados / 3 hires ≈ $20/hire** (migaja, criterio avg-pagado) · 20-50 propuestas en 4h · cuenta de 9 días (9-oct-2026) · 5.0★/2 reseñas = confianza ≠ generosidad |
+| 18-oct | Integrate Claude and Supabase hourly (Israel) | ❌ | Cliente real ($7.2K · 13×5.0★ · 19 hires) PERO **50+ propuestas en 2 HORAS** (job viral) · hire rate 35% <50% · avg pagado $14.83 < $15 · Claude Code/Supabase ∉ stack defendible y el screening exige experiencia similar |
+| 18-oct | Write script for bot to submit form $30-50/hr (US) | ❌ | Payment NO verificado + 1 job · 0% hire · $0 + ongoing 3-6 meses = trampa clásica textual · **el trabajo es tooling de abuso** (rotar IPs/proxies/emails para evadir rate-limits) — riesgo ToS/reputación; el disfraz "QA testing" no lo lava |
+| 18-oct | EasyEDA Pro ESP32 PCB Safety Fixes hourly (Hyderabad) | ❌ | **Trampa del foso:** keyword ESP32 pero entregable = PCB design (EasyEDA/Gerbers/DRC/BOM LCSC/JLCPCB) — skill ∉ stack y exige ejemplos fabricados que no existen · cliente 2 jobs · 0 hires · $0 en 1.5 años · 11/12 invites sin respuesta (mercado votó) · 34 min de posteado, <5 propuestas (el timing perfecto NO arregla el skill mismatch) |
 
 ## 📊 Contador
 
 - **Propuestas enviadas:** 1 (meta semanal: 5 · semana del 16-oct: viernes feriado parcial, cuenta la #1)
-- **Conects:** 104 (tras propuesta #1 y badge) · badge Availability cuesta 14/sem — revisar su ROI el 30-oct
-- **Evaluados:** 11 · **GO:** 1 · **Watchlist:** 2
+- **Conects:** 109 (tras propuesta #1 y badge; +5 de bonus vistos 18-oct en los screenshots) · badge Availability cuesta 14/sem — revisar su ROI el 30-oct
+- **Evaluados:** 15 · **GO:** 1 · **Watchlist:** 2 · ratio de funnel real: ~1 GO por cada 15 evaluados → para 5 GO/sem, las búsquedas guardadas deben pre-filtrar ~75/sem
