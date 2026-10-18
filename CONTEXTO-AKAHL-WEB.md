@@ -77,6 +77,7 @@
 - **11-oct-2026:** regateó hasta **$200 y acepté**. (Mi cotización era $350–450 con piso de $250; acepté por debajo del piso sabiendo que la recuperación viene de las fases siguientes y del mantenimiento. Decisión cerrada.)
 - **14-oct-2026:** **ella informa que hablaron con otra persona que cobra más barato.** Estado: trato en pausa. Respuesta de Kleeders (misma fecha): mensaje de puerta abierta sin igualar precio — oferta en pie en $200 (si reabren, pedir el depósito de $100 ANTES de tocar código; si regresan a rescatar el trabajo del tercero, cotizar de nuevo desde $250–300, precio de rescate). El trabajo de edición de contenido (~$500/mes) sigue normal e intacto.
 - **14-oct-2026 (estado actual):** sin confirmación de que el alcance por escrito haya sido enviado ni del depósito recibido. Es lo pendiente #1.
+- **18-oct-2026 — DECISIÓN FINAL de Kleeders:** NO se envía ningún follow-up a Akahl ("no voy a escribir como si estuviera rogando"). La puerta solo se abre si ELLOS vuelven — y en ese caso: alcance por escrito + depósito de $100 ANTES de tocar código + precio no menor a $200. El proyecto queda EN PAUSA INDEFINIDA. El tiempo y la energía van a Upwork.
 
 ## 7. Alcance del trato a $200 (a enviar por escrito)
 
