@@ -47,9 +47,10 @@
 | 18-oct | Integrate Claude and Supabase hourly (Israel) | ❌ | Cliente real ($7.2K · 13×5.0★ · 19 hires) PERO **50+ propuestas en 2 HORAS** (job viral) · hire rate 35% <50% · avg pagado $14.83 < $15 · Claude Code/Supabase ∉ stack defendible y el screening exige experiencia similar |
 | 18-oct | Write script for bot to submit form $30-50/hr (US) | ❌ | Payment NO verificado + 1 job · 0% hire · $0 + ongoing 3-6 meses = trampa clásica textual · **el trabajo es tooling de abuso** (rotar IPs/proxies/emails para evadir rate-limits) — riesgo ToS/reputación; el disfraz "QA testing" no lo lava |
 | 18-oct | EasyEDA Pro ESP32 PCB Safety Fixes hourly (Hyderabad) | ❌ | **Trampa del foso:** keyword ESP32 pero entregable = PCB design (EasyEDA/Gerbers/DRC/BOM LCSC/JLCPCB) — skill ∉ stack y exige ejemplos fabricados que no existen · cliente 2 jobs · 0 hires · $0 en 1.5 años · 11/12 invites sin respuesta (mercado votó) · 34 min de posteado, <5 propuestas (el timing perfecto NO arregla el skill mismatch) |
+| 18-oct | Full-Stack LMS MVP $100 fijo (Sri Lanka) | ❌ | **Brief de fantasía mejor escrito:** LMS completo (auth+RLS, quizzes server-side, dashboards, PDF/CSV, Stripe, admin, tests+Playwright) en 6-8 semanas × 6 hitos por $100 = **~$2/hr** · cliente $0, 1 job, 0% rate en 5 años de cuenta · exige links de apps Next.js+Supabase+TS en vivo (∉ stack defendible) + screening de RLS · **NUEVO CRITERIO: alcance÷presupuesto — semanas de trabajo ÷ presupuesto de 2-3 dígitos = fantasía, por bien escrito que esté** |
 
 ## 📊 Contador
 
 - **Propuestas enviadas:** 1 (meta semanal: 5 · semana del 16-oct: viernes feriado parcial, cuenta la #1)
 - **Conects:** 109 (tras propuesta #1 y badge; +5 de bonus vistos 18-oct en los screenshots) · badge Availability cuesta 14/sem — revisar su ROI el 30-oct
-- **Evaluados:** 15 · **GO:** 1 · **Watchlist:** 2 · ratio de funnel real: ~1 GO por cada 15 evaluados → para 5 GO/sem, las búsquedas guardadas deben pre-filtrar ~75/sem
+- **Evaluados:** 16 · **GO:** 1 · **Watchlist:** 2 · ratio de funnel real: ~1 GO por cada 15 evaluados → para 5 GO/sem, las búsquedas guardadas deben pre-filtrar ~75/sem · 18-oct: 5/5 NO en el día (todos con skill o economía rota — el bar no baja)
