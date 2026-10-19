@@ -5,6 +5,15 @@
 
 ## 🎯 EN VUELO (esperando respuesta)
 
+### Propuesta #2 — "Stripe + Calendly Integration Expert | Complete Booking, Payment & Payout Setup (Swiss Business)"
+- **GO #2 del funnel (19-oct) — primera excepción justificada: hire rate 46% <50%, PERO $1.1K + 7 hires + 3 activos + 5.0★ = cliente que contrata demostrado**
+- **A enviar:** 19-oct (3h de posteado, <5 propuestas — ventana abierta) · 14 connects · bid $250 fijo · hitos propuestos: $75 auditoría / $175 integración+test+handover · NO trabajar sin hito fondeado (lección Akahl en escrow)
+- **Cliente:** CHE (Zürich) · 5.0★/2 reseñas · $1.1K · 11 jobs · 46% · 3 open jobs · cuenta desde mar-2026 · SOW nivel enterprise con exclusiones y reglas de seguridad (pide marcar límites antes de aceptar)
+- **Stack:** Stripe = EXACTO (Akahl Club en producción) · Calendly = nuevo, abordado con honestidad radical + método en la propuesta (marca personal: "no prometo lo que no puedo entregar")
+- **Estrategia:** propuesta redactada por Claude (auditoría read-only → correcciones aprobadas → test de pago real → handover), 5 screening questions respondidas con honestidad · async/escrito (su zona fuerte)
+- **El premio real:** 1ª reseña 5★ + cliente suizo recurrente ("one reliable specialist", contrata seguido)
+- **Estados:** Submitted → Viewed → Interview → Hired/Declined
+
 ### Propuesta #1 — "I need developer experienced in Youtube music API or Youtube API"
 - **Enviada:** 16-oct-2026 (~12:00pm) · 11 connects · bid $25 fijo (recibe $22.50)
 - **Cliente:** US (Lewes DE) · 4.99★/54 reseñas · $17K gastados · 74 hires · 98 jobs · cuenta desde dic-2020 · activo (vio el post 33 min antes de aplicar)
@@ -66,4 +75,4 @@
 
 - **Propuestas enviadas:** 1 (meta semanal: 5 · semana del 16-oct: viernes feriado parcial, cuenta la #1)
 - **Conects:** 109 (tras propuesta #1 y badge; +5 de bonus vistos 18-oct en los screenshots) · badge Availability cuesta 14/sem — revisar su ROI el 30-oct
-- **Evaluados:** 46 · **GO:** 1 · **Watchlist:** 2 · ratio de funnel real: ~1 GO por cada 15 evaluados → para 5 GO/sem, las búsquedas guardadas deben pre-filtrar ~75/sem · 18-oct: 19/19 NO (feed envenenado: fósiles, carnada, abuso) · **19-oct: 16/16 NO en dos tandas — PERO: tercera tanda consecutiva SIN escanear el foso (IoT/RN/FastAPI); el escaneo sigue viniendo del feed general** · CRITERIO 19-oct: fresco **Y** <10 propuestas — 50+ en la primera hora = NO SIEMPRE · arma contra inundaciones: alertas + minuto 0-30 · patrones permanentes: falsos fosos · fósiles del feed · leer el CONTENIDO siempre · veto por línea roja, no punteo · gig bonito con puerta imposible no es tuyo · Loom/inglés hablado = 2027 · **job que paga tu meta mensual (full-time, $8-11/hr, anti-bot) para alejarte de tu meta real**
+- **Evaluados:** 47 · **GO:** 2 (YouTube API 16-oct · Stripe+Calendly 19-oct) · **Watchlist:** 2 · **Conects: 108 → quedarán ~94 tras enviar la #2** · ratio de funnel real: ~1 GO por cada 15 evaluados → para 5 GO/sem, las búsquedas guardadas deben pre-filtrar ~75/sem · 18-oct: 19/19 NO (feed envenenado) · 19-oct: 16/17 NO — **el GO #2 salió del feed general a las 3h con <5 propuestas: la recompensa de seguir escaneando** · CRITERIO 19-oct: fresco **Y** <10 propuestas — 50+ en la primera hora = NO SIEMPRE · arma contra inundaciones: alertas + minuto 0-30 · patrones permanentes: falsos fosos · fósiles del feed · leer el CONTENIDO siempre · veto por línea roja, no punteo · gig bonito con puerta imposible no es tuyo · Loom/inglés hablado = 2027 · job que paga tu meta mensual para alejarte de tu meta real · **excepción al hire rate >50% SOLO con hires demostrados + plata + reseñas (caso Stripe/Calendly)**
