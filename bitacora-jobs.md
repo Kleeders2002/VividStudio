@@ -22,13 +22,17 @@
 - **Regla:** follow-up único a los 4-5 días SOLO si el job sigue abierto
 - **17-oct:** confirmada viva ("already submitted") · propuestas del job crecieron a 15-20 (está entre las primeras 15) · cliente HIREÓ 2 en el post (llena cupos con varios y elige — puede cerrar sin aviso) · visto por última vez ayer · follow-up posible: 21-22 oct
 
-## 👁️ WATCHLIST (guardados — re-revisar)
+### Propuesta #3 — "Integrate Payid with Monoova API" (Australia) 🇦🇺
+- **GO #3 del funnel (20-oct) — nació de la watchlist:** condición disparada EN VIVO (cliente verificó pago mientras se evaluaba; 9 min entre screenshots: "not verified" → verificado)
+- **A enviar:** 20-oct · 11 connects · bid **$15/hr hourly** (su tarifa, sin descuento) · ongoing 1-3 meses, <30h/sem
+- **Cliente:** AU · cuenta del MISMO DÍA (20-oct) · pago+phone verificados a las 2:46 AM · 1 job · 0% (normal día 0) · 1 invite enviado · spec de nicho real (PayID/Monoova = rails australianos; fantasmas no escriben eso) · activo (vio el post hace 3 min)
+- **Stack:** PayID/Monoova ∉ stack — abordado con honestidad + ramp plan (docs día 1 → esqueleto funcionando día 3); el PATRÓN (checkout→webhook→matching→conciliación) sí es suyo (Akahl Club/Stripe)
+- **Protección hourly:** primera semana acotada ~10-15h con checkpoint; 3 preguntas de scoping en la propuesta (banco/agregador, volumen, contra qué se concilia) · async/escrito
+- **Red flags vigiladas:** si evita responder scoping o intenta salirse de Upwork → walk away
+- **Estados:** Submitted → Viewed → Interview → Hired/Declined
 
-### "Integrate Payid with Monoova API" (Australia)
-- **$15-35/hr hourly · 1-3 meses ongoing · pago SIN verificar · cuenta creada HOY (20-oct) · fintech australiano (PayID/Monoova ∉ stack) · 5-10 propuestas · 11 connects**
-- **Re-revisar si:** el cliente verifica su método de pago (y de ideal lo convierte a fijo con hito fondeado) → entonces re-evaluar completo con el árbol de $0-gastado
-- **Origen:** instinto de Kleeders (20-oct): "puede ser alguien como yo pero del otro lado — cliente nuevo que nunca ha pagado" — VÁLIDO como posibilidad; el árbol de mecánica decide si es real. Primerizo legítimo verifica y fondea; no comprometido no lo hace
-- Guardado ❤️ el 20-oct
+
+## 👁️ WATCHLIST (guardados — re-revisar)
 
 ### "App Developer for Completion and Enhancement" (Massivo, app nocturna Venezuela)
 - **$1,000 fijo · español · mercado VE · <5 propuestas** — PERO: payment NO verificado, cuenta creada el mismo día (17-oct), 0% hire rate, scope "ongoing" ambiguo, 2 invites sin respuesta
@@ -82,6 +86,6 @@
 
 ## 📊 Contador
 
-- **Propuestas enviadas:** 2 EN VUELO CONFIRMADO (#1 YouTube 16-oct · #2 Stripe/Suiza enviada 19-oct con hitos 75/175) · meta semanal: 5 · van 2/5
-- **Conects:** 92 · badge Availability cuesta 14/sem — revisar su ROI el 30-oct
-- **Evaluados:** 50 · **GO:** 2 (YouTube API 16-oct · Stripe+Calendly 19-oct) · **Watchlist:** 3 (Massivo · QA Chipre · PayID Australia) · ratio de funnel real: ~1 GO por cada 15 evaluados → para 5 GO/sem, las búsquedas guardadas deben pre-filtrar ~75/sem · 18-oct: 19/19 NO · 19-oct: 16/17 NO (GO #2 a las 3h con <5 propuestas) · 20-oct: 5/5 NO (fantasma línea 1 · espejo elite · SOW cosecha de planes) · CRITERIO 19-oct: fresco **Y** <10 propuestas — 50+ en la primera hora = NO SIEMPRE · arma contra inundaciones: alertas + minuto 0-30 · **ÁRBOL $0-GASTADO (20-oct): verified? → hito fondeado antes de empezar? → banda + scope acotado? → primer hito pequeño? → 5+ posts 0 hires = time-waster → todo sí = GO con escrow** · patrones permanentes: falsos fosos · fósiles · leer el CONTENIDO · veto por línea roja · gig con puerta imposible no es tuyo · Loom/inglés hablado = 2027 · meta mensual que aleja de la meta real · excepción hire rate SOLO con hires demostrados · filtro en DOS ejes (cliente Y economía/contenido) · avg POR HIRE manda sobre avg por hora · **SOW hermoso ≠ billetera llena; "state your plan" sin presupuesto = cosecha de propuestas; piezas periféricas de tu stack no cambian el core pagado**
+- **Propuestas enviadas/en vuelo:** #1 YouTube (16-oct) · #2 Stripe/Suiza (19-oct, hitos 75/175) · #3 PayID/Australia (20-oct, $15/hr hourly, semana 1 acotada) · meta semanal: 5 · **van 2/5 (la #3 cuenta al enviar)**
+- **Conects:** 91 → quedarán ~80 tras enviar la #3 · badge Availability cuesta 14/sem — revisar su ROI el 30-oct
+- **Evaluados:** 51 · **GO:** 3 (YouTube API 16-oct · Stripe+Calendly 19-oct · PayID 20-oct) · **Watchlist:** 2 (Massivo · QA Chipre) · ratio de funnel real: ~1 GO por cada 15 evaluados → para 5 GO/sem, las búsquedas guardadas deben pre-filtrar ~75/sem · 18-oct: 19/19 NO · 19-oct: 16/17 NO (GO #2 a las 3h con <5 propuestas) · 20-oct: 5/5 NO + GO #3 desde watchlist · CRITERIO 19-oct: fresco **Y** <10 propuestas — 50+ en la primera hora = NO SIEMPRE · arma contra inundaciones: alertas + minuto 0-30 · **ÁRBOL $0-GASTADO (20-oct): verified? → hito fondeado antes de empezar? (hourly = acotar semana 1 + checkpoint) → banda + scope acotado? → 5+ posts 0 hires = time-waster → todo sí = GO** · patrones permanentes: falsos fosos · fósiles · leer el CONTENIDO · veto por línea roja · gig con puerta imposible no es tuyo · Loom/inglés hablado = 2027 · meta mensual que aleja de la meta real · excepción hire rate SOLO con hires demostrados · filtro en DOS ejes (cliente Y economía/contenido) · avg POR HIRE manda sobre avg por hora · **SOW hermoso ≠ billetera llena; "state your plan" sin presupuesto = cosecha de propuestas; piezas periféricas de tu stack no cambian el core pagado · la watchlist FUNCIONA: condición disparada en vivo 9 min después de crearse (PayID → GO #3)**
