@@ -24,6 +24,12 @@
 
 ## 👁️ WATCHLIST (guardados — re-revisar)
 
+### "Integrate Payid with Monoova API" (Australia)
+- **$15-35/hr hourly · 1-3 meses ongoing · pago SIN verificar · cuenta creada HOY (20-oct) · fintech australiano (PayID/Monoova ∉ stack) · 5-10 propuestas · 11 connects**
+- **Re-revisar si:** el cliente verifica su método de pago (y de ideal lo convierte a fijo con hito fondeado) → entonces re-evaluar completo con el árbol de $0-gastado
+- **Origen:** instinto de Kleeders (20-oct): "puede ser alguien como yo pero del otro lado — cliente nuevo que nunca ha pagado" — VÁLIDO como posibilidad; el árbol de mecánica decide si es real. Primerizo legítimo verifica y fondea; no comprometido no lo hace
+- Guardado ❤️ el 20-oct
+
 ### "App Developer for Completion and Enhancement" (Massivo, app nocturna Venezuela)
 - **$1,000 fijo · español · mercado VE · <5 propuestas** — PERO: payment NO verificado, cuenta creada el mismo día (17-oct), 0% hire rate, scope "ongoing" ambiguo, 2 invites sin respuesta
 - **Re-revisar si:** el cliente verifica su método de pago → entonces re-evaluar completo (podría ser el mejor job de la semana)
