@@ -23,8 +23,9 @@
 - **17-oct:** confirmada viva ("already submitted") · propuestas del job crecieron a 15-20 (está entre las primeras 15) · cliente HIREÓ 2 en el post (llena cupos con varios y elige — puede cerrar sin aviso) · visto por última vez ayer · follow-up posible: 21-22 oct
 
 ### Propuesta #3 — "Integrate Payid with Monoova API" (Australia) 🇦🇺
+- **ENVIADA: 20-oct** · 11 connects (quedan 80) · bid **$15/hr** · rate increase: Never
 - **GO #3 del funnel (20-oct) — nació de la watchlist:** condición disparada EN VIVO (cliente verificó pago mientras se evaluaba; 9 min entre screenshots: "not verified" → verificado)
-- **A enviar:** 20-oct · 11 connects · bid **$15/hr hourly** (su tarifa, sin descuento) · ongoing 1-3 meses, <30h/sem
+- **Cliente:** AU · cuenta del MISMO DÍA (20-oct) · pago+phone verificados · spec de nicho real (PayID/Monoova = rails australianos) · activo, envió invite
 - **Cliente:** AU · cuenta del MISMO DÍA (20-oct) · pago+phone verificados a las 2:46 AM · 1 job · 0% (normal día 0) · 1 invite enviado · spec de nicho real (PayID/Monoova = rails australianos; fantasmas no escriben eso) · activo (vio el post hace 3 min)
 - **Stack:** PayID/Monoova ∉ stack — abordado con honestidad + ramp plan (docs día 1 → esqueleto funcionando día 3); el PATRÓN (checkout→webhook→matching→conciliación) sí es suyo (Akahl Club/Stripe)
 - **Protección hourly:** primera semana acotada ~10-15h con checkpoint; 3 preguntas de scoping en la propuesta (banco/agregador, volumen, contra qué se concilia) · async/escrito
@@ -86,6 +87,6 @@
 
 ## 📊 Contador
 
-- **Propuestas enviadas/en vuelo:** #1 YouTube (16-oct) · #2 Stripe/Suiza (19-oct, hitos 75/175) · #3 PayID/Australia (20-oct, $15/hr hourly, semana 1 acotada) · meta semanal: 5 · **van 2/5 (la #3 cuenta al enviar)**
-- **Conects:** 91 → quedarán ~80 tras enviar la #3 · badge Availability cuesta 14/sem — revisar su ROI el 30-oct
+- **Propuestas enviadas:** **3/5** — #1 YouTube (16-oct) · #2 Stripe/Suiza (19-oct, hitos 75/175) · #3 PayID/Australia (20-oct, $15/hr) · faltan 2 y quedan 3 días laborables
+- **Conects:** 80 · badge Availability cuesta 14/sem — revisar su ROI el 30-oct
 - **Evaluados:** 51 · **GO:** 3 (YouTube API 16-oct · Stripe+Calendly 19-oct · PayID 20-oct) · **Watchlist:** 2 (Massivo · QA Chipre) · ratio de funnel real: ~1 GO por cada 15 evaluados → para 5 GO/sem, las búsquedas guardadas deben pre-filtrar ~75/sem · 18-oct: 19/19 NO · 19-oct: 16/17 NO (GO #2 a las 3h con <5 propuestas) · 20-oct: 5/5 NO + GO #3 desde watchlist · CRITERIO 19-oct: fresco **Y** <10 propuestas — 50+ en la primera hora = NO SIEMPRE · arma contra inundaciones: alertas + minuto 0-30 · **ÁRBOL $0-GASTADO (20-oct): verified? → hito fondeado antes de empezar? (hourly = acotar semana 1 + checkpoint) → banda + scope acotado? → 5+ posts 0 hires = time-waster → todo sí = GO** · patrones permanentes: falsos fosos · fósiles · leer el CONTENIDO · veto por línea roja · gig con puerta imposible no es tuyo · Loom/inglés hablado = 2027 · meta mensual que aleja de la meta real · excepción hire rate SOLO con hires demostrados · filtro en DOS ejes (cliente Y economía/contenido) · avg POR HIRE manda sobre avg por hora · **SOW hermoso ≠ billetera llena; "state your plan" sin presupuesto = cosecha de propuestas; piezas periféricas de tu stack no cambian el core pagado · la watchlist FUNCIONA: condición disparada en vivo 9 min después de crearse (PayID → GO #3)**
