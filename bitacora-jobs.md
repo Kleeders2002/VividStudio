@@ -16,11 +16,11 @@
 
 ### Propuesta #1 — "I need developer experienced in Youtube music API or Youtube API"
 - **Enviada:** 16-oct-2026 (~12:00pm) · 11 connects · bid $25 fijo (recibe $22.50)
-- **Cliente:** US (Lewes DE) · 4.99★/54 reseñas · $17K gastados · 74 hires · 98 jobs · cuenta desde dic-2020 · activo (vio el post 33 min antes de aplicar)
+- **Cliente:** US (Lewes DE) · 4.99★/54 reseñas · $17K gastados · **77 hires · 13 activos** · 100 jobs · 64% hire · cuenta desde dic-2020
 - **Entrega ofrecida:** 2-3 días · script Python + YouTube Data API v3 → plays/views + IDs a CSV/JSON · pide API key al cliente
 - **Estados posibles:** Submitted → Viewed → Interview (avisar a Claude YA) → Declined → Hired
-- **Regla:** follow-up único a los 4-5 días SOLO si el job sigue abierto
-- **17-oct:** confirmada viva ("already submitted") · propuestas del job crecieron a 15-20 (está entre las primeras 15) · cliente HIREÓ 2 en el post (llena cupos con varios y elige — puede cerrar sin aviso) · visto por última vez ayer · follow-up posible: 21-22 oct
+- **21-oct:** job sigue abierto (5 días) · cliente vio el post hace 3 días · 2 hires · 1 entrevistando · propuesta sin vista
+- **⚠️ FOLLOW-UP NO EXISTE PARA ESTE FLUJO (21-oct):** Upwork NO abre chat con clientes que no respondieron una propuesta simple (solo con invite, o si el cliente escribe primero) — la página de Proposal details solo tiene Edit/Withdraw. Opción "withdraw + reaplicar" = bump real pero cuesta 11 connects nuevos → **NO vale para un job de $25 visto hace 3 días con 2 hires ya hechos** · **REGLA NUEVA: el follow-up solo aplica cuando HAY canal — cliente escribió primero y se enfrió, invites, contratos previos** · la propuesta queda en vuelo tal cual
 
 ### Propuesta #3 — "Integrate Payid with Monoova API" (Australia) 🇦🇺
 - **ENVIADA: 20-oct** · 11 connects (quedan 80) · bid **$15/hr** · rate increase: Never
