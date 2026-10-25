@@ -127,7 +127,7 @@
 
 ## 📊 Contador
 
-- **Propuestas enviadas:** **5 ACUMULADAS — #1 YouTube (16-oct, VISTA por cliente 👁️) · #2 Stripe/Suiza (19-oct) · #3 PayID (20-oct) · #4 YouTube scraper (22-oct) · #5 LoRaWAN (24-oct, sábado)** · semana 2 formal (lun-vie) cerró **3/5** — bajo cuota, dato dicho; el mes lleva 5 de 15 → ritmo necesario ~1.7/día laborable en semana 3
+- **Propuestas enviadas:** **6 ACUMULADAS — #1 YouTube (16-oct, VISTA 👁️) · #2 Stripe/Suiza (19-oct) · #3 PayID (20-oct) · #4 YouTube scraper (22-oct) · #5 LoRaWAN (24-oct) · #6 Calculator continuation (25-oct, $40K cliente, $50/hr payer)** · meta del mes 15: van 6, quedan 9 en 6 días laborables = **1.5/día estricto**
 - **Conects:** ~49 → **+8 GRATIS si ve el video de seguridad del banner** (1 minuto = 8 connects — aprovechar SIEMPRE esos banners) · badge Availability cuesta 14/sem — revisar su ROI el 30-oct
 - **REGLA BOOST ESCALPELO (22-oct, propuesta de Kleeders refinada):** boost de 1-2 connects SOLO si se cumplen las 4: (a) job pasó el checklist completo, (b) 10-20 propuestas (fuera de la ventana ideal pero vale), (c) el boost deja en top 3 con ≤2 connects, (d) presupuesto fijo ≥$100. **En todo lo demás: 0** — en <10 propuestas todos son leídos (boost = cero ganancia) y en 50 no deberías estar · estreno pendiente: entra a la caja de herramientas del "arreglar el rifle" SOLO si en la revisión del 5-nov hay 0 vistas en 15 propuestas
 - **Evaluados:** 78+ · **GO:** 5 (en vuelo, ver sección superior) · **Watchlist:** 3 (⭐ Fabricante NL · Massivo · QA Chipre)
