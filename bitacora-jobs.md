@@ -5,12 +5,12 @@
 
 ## 🎯 EN VUELO (esperando respuesta)
 
-### Propuesta #7 — "Next.js UI Developer for Frontend of marketing Reporting Dashboard" — **hourly $15-30** (US 🇺🇸, agencia, 5.0★/5, $10K+)
-- **GO #7 REAL (26-oct, lunes — la re-evaluación prometida el sábado se cumplió):** sigue abierto con 10-15 propuestas + cliente élite (5.0★/5 · verified · $10K+ · agencia construyendo dashboard para clientes reales) · scope = frontend Next.js sobre backend YA construido (React lane)
-- **Gap honesto:** Next.js producción ∉ enviado — se posiciona como React dev que trabaja dentro de codebase Next.js (la pregunta 1 lo convierte en conversación) · rate $15/hr = borde de banda, sube con entregas
-- **2 preguntas de scoping en la propuesta:** setup actual del frontend (App Router/pages, styling) y librería de charts elegida o por proponer
-- **Enviada:** 26-oct (día 7 del post — agencia colecciona con calma: 10-15 en 7 días = lectora cuidadosa, no funeral) · 14 connects
-- **Estados:** Submitted → Viewed → Interview → Hired/Declined
+### ~~Propuesta #7~~ — **REVOCADA POR LECTURA COMPLETA antes/después de enviar: "Next.js UI Designer" era un job de DISEÑADOR UI/UX, no de developer** (US, agencia, 5.0★/5, $10K+)
+- **MI ERROR DE LECTURA (Claude):** el título decía "UI **Designer**" desde el principio y lo leí como developer por las keywords React/Next.js · el post completo revela: entregable = **diseño en Figma** (tipografía, spacing, colors, visual hierarchy, charts), portfolio de **2-3 dashboards personalmente diseñados** requerido ("applications without relevant dashboard design examples will not be considered"), *"This is not a backend development project"* literal
+- **La verdad de Kleeders:** cero dashboards diseñados en Figma — su portfolio es de productos CONSTRUIDOS · mi propuesta (React dev contra backend) no correspondía con el job real
+- **14 connects en riesgo (si llegó a enviarse) — y la propuesta hubiese sido descartada por su propio filtro de portfolio**
+- **LECCIÓN MAYOR #2 DEL DÍA (para Kleeders Y para Claude): el TITULAR nombra la profesión ("UI Designer") y las skills verdes dicen lo tuyo (React/Next.js) — el entregable core manda. Tercera variante del patrón: carnada de herramienta familiar (Claude Code), foso-vecino (Modbus/DSP), y ahora TÍTULO-DESIGNER con stack tuyo en secundario**
+- **Estados:** NO-GO — no enviada (confirmar) |
 
 ### Propuesta #2 — "Stripe + Calendly Integration Expert | Complete Booking, Payment & Payout Setup (Swiss Business)"
 - **GO #2 del funnel (19-oct) — primera excepción justificada: hire rate 46% <50%, PERO $1.1K + 7 hires + 3 activos + 5.0★ = cliente que contrata demostrado**
