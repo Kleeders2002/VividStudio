@@ -5,6 +5,13 @@
 
 ## 🎯 EN VUELO (esperando respuesta)
 
+### Propuesta #7 — "Next.js UI Developer for Frontend of marketing Reporting Dashboard" — **hourly $15-30** (US 🇺🇸, agencia, 5.0★/5, $10K+)
+- **GO #7 REAL (26-oct, lunes — la re-evaluación prometida el sábado se cumplió):** sigue abierto con 10-15 propuestas + cliente élite (5.0★/5 · verified · $10K+ · agencia construyendo dashboard para clientes reales) · scope = frontend Next.js sobre backend YA construido (React lane)
+- **Gap honesto:** Next.js producción ∉ enviado — se posiciona como React dev que trabaja dentro de codebase Next.js (la pregunta 1 lo convierte en conversación) · rate $15/hr = borde de banda, sube con entregas
+- **2 preguntas de scoping en la propuesta:** setup actual del frontend (App Router/pages, styling) y librería de charts elegida o por proponer
+- **Enviada:** 26-oct (día 7 del post — agencia colecciona con calma: 10-15 en 7 días = lectora cuidadosa, no funeral) · 14 connects
+- **Estados:** Submitted → Viewed → Interview → Hired/Declined
+
 ### Propuesta #2 — "Stripe + Calendly Integration Expert | Complete Booking, Payment & Payout Setup (Swiss Business)"
 - **GO #2 del funnel (19-oct) — primera excepción justificada: hire rate 46% <50%, PERO $1.1K + 7 hires + 3 activos + 5.0★ = cliente que contrata demostrado**
 - **A enviar:** 19-oct (3h de posteado, <5 propuestas — ventana abierta) · 14 connects · bid $250 fijo · hitos propuestos: $75 auditoría / $175 integración+test+handover · NO trabajar sin hito fondeado (lección Akahl en escrow)
