@@ -22,13 +22,14 @@
 - **21-oct:** job sigue abierto (5 días) · cliente vio el post hace 3 días · 2 hires · 1 entrevistando · propuesta sin vista
 - **⚠️ FOLLOW-UP NO EXISTE PARA ESTE FLUJO (21-oct):** Upwork NO abre chat con clientes que no respondieron una propuesta simple (solo con invite, o si el cliente escribe primero) — la página de Proposal details solo tiene Edit/Withdraw. Opción "withdraw + reaplicar" = bump real pero cuesta 11 connects nuevos → **NO vale para un job de $25 visto hace 3 días con 2 hires ya hechos** · **REGLA NUEVA: el follow-up solo aplica cuando HAY canal — cliente escribió primero y se enfrió, invites, contratos previos** · la propuesta queda en vuelo tal cual
 
-### Propuesta #8 — "Build Handheld Prototype from Modules" — **$500 fijo** (Australia 🇦🇺)
-- **GO #8 del funnel (25-oct):** armar módulos off-the-shelf en enclosure pistol-grip con pantalla 2.8" — **SIN firmware** ("I'll write all the code myself" — el riesgo de código desaparece) · hardware assembly = TU LANE (PharmaMonitor hardware se construyó igual) · $500 = $20-30/hr efectivo · posted yesterday, 15-20 propuestas
-- **Las 3 condiciones VAN EN la propuesta:** (1) milestone fondeado ANTES de comprar componentes (cliente $0/0 reseñas primerizo) · (2) componentes a costo del cliente con links aprobados (tú no absorbes partes ni envío desde VE) · (3) spec check: qué controla/mide el handheld
-- **Propuesta redactada y lista · bid $500, hito único financiado por adelantado**
-- **Estados:** Submitted → Viewed → Interview → Hired/Declined
-
-### ~~Propuesta #7~~ — REVOCADA antes de enviar: "Sui Move dApp" hourly $40-90 (Philippines)
+### ~~Propuesta #7~~ — REVOCADA antes de enviar (2 veces): "Build Handheld Prototype from Modules" $500 (Perth, Australia 🇦🇺)
+- **GO #8 (luego renumerado #7) REVOCADO por lectura completa — 2 vetos nuevos que el snippet escondía:**
+- **(1) VETO LOGÍSTICO DE SALIDA:** el post exige **enviar el dispositivo terminado a Perth, Australia** — la salida física desde Venezuela es limitada/cara (DHL por agente ~$150-250+, rutas escasas) y el dispositivo lleva **batería de litio** (el propio post advierte "battery shipping rules apply") · **los casilleros son de ENTRADA (US→VE); la SALIDA VE→mundo es el punto ciego**
+- **(2) DELIVERABLE CAD:** diseñar y **imprimir en 3D** el case pistol-grip + entregar STL/source CAD — diseño CAD + acceso a impresión 3D en VE no existen en tu historial · y el screening pide **fotos de builds previos "in printed cases"** — no las tienes
+- **La contabilidad con logística:** $500 − ~$150-250 envío − 20-30h (ensamblaje + CAD + coordinación) = <$10/hr con riesgo de pérdida ante cliente $0/0 reseñas
+- **LO QUE SÍ QUEDA:** la lane de ensamblaje es tuya — para jobs donde el producto NO deba salir de VE o el cliente ensamble de su lado
+- **LECCIÓN MAYOR (regla permanente #16): todo job que exija ENTREGAR un producto físico fuera de Venezuela activa el chequeo logístico de salida (ruta, costo, baterías) ANTES del veredicto — los casilleros son de entrada; la salida es el punto ciego**
+- **Estados:** NO-GO — nunca enviada
 - **Kleeders pidió "mírala completa" ANTES de enviar — y la lectura completa REVOCÓ mi GO #7:** el snippet decía "contracts deployed, full-stack needed" pero el BULLET #1 real = **"Update and extend existing Sui Move smart contracts with new loyalty rewards features"** = escribir Move para un dApp EN VIVO — blockchain/Move ∉ stack, cero en tu historia · "Practical experience with Sui Move" en Required Experience · cliente de 9 DÍAS, 0 hires, 3 open jobs + job hermano con requisito étnico-geográfico ("Asian in Europe") = churn/reseller signals · $40-90/hr anzuelo
 - **NO se envió — 14 connects salvados** · **LECCIÓN MAYOR DEL FUNNEL: los snippets esconden el entregable core — el BULLET #1 de "What You Will Do" se lee completo ANTES de cualquier veredicto, aunque el GO parezca evidente (aplica también a mis propios GOs)**
 
