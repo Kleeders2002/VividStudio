@@ -5,6 +5,14 @@
 
 ## 🎯 EN VUELO (esperando respuesta)
 
+### 🌟 INVITACIÓN ENTERPRISE — "Paid Survey on Platform Use and AI" — **$9 / 20 minutos / 0 CONNECTS** (US 🇺🇸, Upwork Enterprise Client)
+- **LA PRIMERA INVITACIÓN INBOUND DEL FUNNEL (3-nov):** el cliente vio el PERFIL de Kleeders y lo invitó por nombre — "Apply for free" = 0 connects · **el canal inbound ABIERTO** (perfil corregido + IDV + LatAm disparó un invite enterprise)
+- **El cliente:** Upwork Enterprise Client · **4.9★/3,075 reseñas · 100% hire rate · 21,187 hires · $724K pagados · $25.12/hr · 1,210 jobs** — el cliente más verificado posible · paga encuestas rápido y confiable
+- **El job:** encuesta de 20 min sobre uso de plataformas freelance, AI en workflows, lealtad de plataforma — **$27/hr efectivo** · Locations incluye **Latin America ✓** · Kleeders califica perfecto (freelance tech + pago <24 meses + AI user + LatAm)
+- **Aplicada:** 3-nov · 0 connects · confirmación breve enviada
+- **Valor estratégico:** primer dollar del funnel posible ESTA SEMANA + los clientes de research INVITAN REPETIDAMENTE (estudios mensuales $9-50 c/u a perfiles que responden bien)
+- **Estados:** Applied → Survey session → $9 → (más invitaciones futuras)
+
 ### ~~Propuesta #7~~ — **REVOCADA POR LECTURA COMPLETA antes/después de enviar: "Next.js UI Designer" era un job de DISEÑADOR UI/UX, no de developer** (US, agencia, 5.0★/5, $10K+)
 - **MI ERROR DE LECTURA (Claude):** el título decía "UI **Designer**" desde el principio y lo leí como developer por las keywords React/Next.js · el post completo revela: entregable = **diseño en Figma** (tipografía, spacing, colors, visual hierarchy, charts), portfolio de **2-3 dashboards personalmente diseñados** requerido ("applications without relevant dashboard design examples will not be considered"), *"This is not a backend development project"* literal
 - **La verdad de Kleeders:** cero dashboards diseñados en Figma — su portfolio es de productos CONSTRUIDOS · mi propuesta (React dev contra backend) no correspondía con el job real
