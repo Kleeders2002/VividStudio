@@ -10,8 +10,8 @@
 - **El cliente:** Upwork Enterprise Client · **4.9★/3,075 reseñas · 100% hire rate · 21,187 hires · $724K pagados · $25.12/hr · 1,210 jobs** — el cliente más verificado posible · paga encuestas rápido y confiable
 - **El job:** encuesta de 20 min sobre uso de plataformas freelance, AI en workflows, lealtad de plataforma — **$27/hr efectivo** · Locations incluye **Latin America ✓** · Kleeders califica perfecto (freelance tech + pago <24 meses + AI user + LatAm)
 - **Aplicada:** 3-nov · 0 connects · confirmación breve enviada
-- **Valor estratégico:** primer dollar del funnel posible ESTA SEMANA + los clientes de research INVITAN REPETIDAMENTE (estudios mensuales $9-50 c/u a perfiles que responden bien)
-- **Estados:** Applied → Survey session → $9 → (más invitaciones futuras)
+- **RESULTADO (9-nov): RECHAZADO para ESTE estudio — "you don't meet the criteria for this particular project" — PERO DENTRO DEL POOL:** *"As new studies come up that match your profile, we'll reach out to you directly"* + invita a explorar otros estudios GrapeData abiertos · la sala confirma tanda de 12+ freelancers invitados y filtrados por cupo · respuesta de cortesía enviada a Teddy (relación cálida) · **contabilidad: 0 connects, $0 esta sesión, pool de GrapeData ENTERO — semilla plantada, los estudios que calcen llegarán solos al buzón** · acción: revisar otros estudios GrapeData abiertos y aplicar a los que calce
+- **Estados:** ~~Applied → Survey session → $9~~ → **Applied → Filtered out (pool entry) → future studies**
 
 ### ~~Propuesta #7~~ — **REVOCADA POR LECTURA COMPLETA antes/después de enviar: "Next.js UI Designer" era un job de DISEÑADOR UI/UX, no de developer** (US, agencia, 5.0★/5, $10K+)
 - **MI ERROR DE LECTURA (Claude):** el título decía "UI **Designer**" desde el principio y lo leí como developer por las keywords React/Next.js · el post completo revela: entregable = **diseño en Figma** (tipografía, spacing, colors, visual hierarchy, charts), portfolio de **2-3 dashboards personalmente diseñados** requerido ("applications without relevant dashboard design examples will not be considered"), *"This is not a backend development project"* literal
