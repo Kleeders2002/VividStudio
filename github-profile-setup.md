@@ -127,6 +127,8 @@ Cada repo de PharmaMonitor merece un README profesional con arquitectura. **Dime
 ## PASO 6 — Seguridad continua (ya auditado ✅)
 
 - ✅ 9 repos escaneados: cero secretos en toda la historia de git (26-oct)
+- ✅ **Git local corregido (26-oct):** `user.name "Kleeders Ortiz"` + `user.email 85421863+Kleeders2002@users.noreply.github.com` — todos los commits futuros usan el noreply (tu Gmail ya no se expone en los metadatos de repos públicos) · **en la página Emails: activa "Block command line pushes that expose my email" → ON** (bloquea cualquier push que filtre el correo real)
+- ⚠️ Nota: los commits ANTERIORES a hoy siguen mostrando kleesteban27@gmail.com en sus metadatos — reescribir historia no vale la pena; de hoy en adelante está protegido
 - ⚠️ Regla futura: jamás commits de virtualenvs (PharmaMonitorAPI tiene `pharmamonitorapi-env/` commiteado — inofensivo pero engorda el repo; para repos nuevos: .gitignore con `venv/` y `*.env`)
 - ⚠️ Akahl Atelier: el .env real está bien gitignoreado ✓ — no lo agregues nunca
 
