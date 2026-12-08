@@ -1,20 +1,24 @@
 /* ============================================================
    DATOS QUE NO CAMBIAN ENTRE IDIOMAS
    ------------------------------------------------------------
-   ⚠️ PENDIENTE ANTES DE COMPARTIR EL SITIO (links placeholder → 404):
-   1. linkedin → crear el perfil primero (ver CONTEXTO.md §12) y poner
-                 la URL personalizada linkedin.com/in/kleedersortiz
-   ✅ github resuelto (29-sep): github.com/Kleeders2002
-   ✅ upwork resuelto (16-oct): perfil público en vivo
+   ✅ github (29-sep): github.com/Kleeders2002
+   ✅ upwork (16-oct): perfil público en vivo
+   ✅ linkedin (8-dic): linkedin.com/in/kleedersortiz
+   ✅ whatsapp (8-dic): +58 424-1739462 (WhatsApp Business — Vivid Studio)
    ============================================================ */
 
 export const LINKS = {
   upwork: "https://www.upwork.com/freelancers/~01fa7bbc7a4130d0b8", // ✅ 16-oct
   email: "kleeders@vividstudio.dev",
-  linkedin: "https://www.linkedin.com/in/TU-USUARIO", // ⚠️ TODO
+  linkedin: "https://www.linkedin.com/in/kleedersortiz/", // ✅ 8-dic
   github: "https://github.com/Kleeders2002",
   bazar: "https://bazar.vividstudio.dev",
+  whatsapp: "584241739462", // sin "+" — formato wa.me
 };
+
+// wa.me con mensaje prellenado (el texto viene de content.<lang>.js)
+export const whatsappUrl = (text) =>
+  `https://wa.me/${LINKS.whatsapp}?text=${encodeURIComponent(text)}`;
 
 export const PROJECT_IMAGES = [
   // `real` = tu screenshot en /public/images/projects/ — si el archivo no

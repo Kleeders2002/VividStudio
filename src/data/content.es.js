@@ -33,7 +33,7 @@ const content = {
   },
 
   hero: {
-    badge: "Ing. en Informática · UCAB · Graduación: Dic 2026",
+    badge: "Ing. en Informática · UCAB · Graduado Dic 2026",
     titleA: "Vivid",
     titleB: "Studio",
     tagline: "Desarrollo de software, sistemas IoT y aplicaciones a medida",
@@ -46,12 +46,12 @@ const content = {
   about: {
     kicker: "Sobre mí",
     title: "Ingeniería end-to-end, del hardware a la interfaz",
-    text: "Estoy culminando la Ingeniería en Informática en la UCAB (Universidad Católica Andrés Bello, Venezuela) — me gradúo en diciembre de 2026 — especializado en desarrollo full-stack y sistemas IoT. Mi Trabajo de Grado, PharmaMonitor, fue una plataforma completa de monitoreo IoT para cadena de frío — firmware, API, web y app móvil, todo construido por mí — validada durante 7 días en una farmacia real con 100% de completitud de datos. Refleja cómo trabajo: proyectos de punta a punta, hechos a medida y listos para producción. Ya también entregué trabajo real para un cliente: un portal B2B de catálogo y un e-commerce por suscripción para una marca de moda.",
+    text: "Soy Kleeders Ortiz, Ingeniero en Informática (UCAB, Universidad Católica Andrés Bello, Venezuela — graduado en diciembre de 2026, Trabajo de Grado calificado 19/20), especializado en desarrollo full-stack y sistemas IoT. Mi Trabajo de Grado, PharmaMonitor, fue una plataforma completa de monitoreo IoT para cadena de frío — firmware, API, web y app móvil, todo construido por mí — validada durante 7 días en una farmacia real con 100% de completitud de datos. Refleja cómo trabajo: proyectos de punta a punta, hechos a medida y listos para producción. También entrego trabajo real para clientes: un portal B2B de catálogo y un e-commerce por suscripción para Akahl Style, con el catálogo ya en producción.",
     // Cifras honestas y defendibles en una entrevista. No las infles.
     stats: [
       { icon: Layers, value: 3, suffix: "", label: "Productos construidos de punta a punta", detail: "Web · Mobile · IoT" },
       { icon: Gauge, value: 100, suffix: "%", label: "Código hecho a medida", detail: "Sin plantillas, sin atajos" },
-      { icon: GraduationCap, value: 2026, suffix: "", label: "Ing. en Informática", detail: "UCAB · pensum IEEE/ACM" },
+      { icon: GraduationCap, value: 19, suffix: "/20", label: "Nota del Trabajo de Grado", detail: "PharmaMonitor — UCAB" },
     ],
   },
 
@@ -329,6 +329,8 @@ const content = {
     description:
       "Hablemos de cómo convertirlo en un producto funcional. Respondo rápido y trabajo con entregas claras.",
     cta: "Contrátame en Upwork",
+    whatsappLabel: "Escríbeme por WhatsApp",
+    whatsappText: "Hola Kleeders, vi tu sitio y quiero discutir un proyecto",
     note: "Suelo responder en cuestión de horas — UTC-4, horario compatible con EE.UU.",
   },
 

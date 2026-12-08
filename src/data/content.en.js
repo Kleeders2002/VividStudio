@@ -36,7 +36,7 @@ const content = {
   },
 
   hero: {
-    badge: "Informatics Engineer · UCAB · Graduating Dec 2026",
+    badge: "Informatics Engineer · UCAB · Graduated Dec 2026",
     titleA: "Vivid",
     titleB: "Studio",
     tagline: "Software development, IoT systems & custom applications",
@@ -49,12 +49,12 @@ const content = {
   about: {
     kicker: "About me",
     title: "End-to-end engineering, from hardware to interface",
-    text: "I'm finishing my B.Sc. in Informatics Engineering at UCAB (Universidad Católica Andrés Bello, Venezuela) — graduating December 2026 — specialized in full-stack development and IoT systems. My thesis, PharmaMonitor, was a complete IoT cold-chain monitoring platform — firmware, API, web and mobile app, all built by me — validated for 7 days in a real pharmacy with 100% data completeness. It captures how I work: end-to-end projects, built from scratch and ready for production. I've already shipped real client work too: a B2B catalogue portal and a subscription e-commerce platform for a fashion brand.",
+    text: "I'm Kleeders Ortiz, an Informatics Engineer (B.Sc., UCAB — Universidad Católica Andrés Bello, Venezuela — graduated December 2026, thesis graded 19/20), specialized in full-stack development and IoT systems. My thesis, PharmaMonitor, was a complete IoT cold-chain monitoring platform — firmware, API, web and mobile app, all built by me — validated for 7 days in a real pharmacy with 100% data completeness. It captures how I work: end-to-end projects, built from scratch and ready for production. I also ship real client work: a B2B catalogue portal and a subscription e-commerce for Akahl Style, with the catalogue already in production.",
     // Cifras honestas y defendibles en una entrevista. No las infles.
     stats: [
       { icon: Layers, value: 3, suffix: "", label: "Products built end-to-end", detail: "Web · Mobile · IoT" },
       { icon: Gauge, value: 100, suffix: "%", label: "Custom-built code", detail: "No templates, no shortcuts" },
-      { icon: GraduationCap, value: 2026, suffix: "", label: "B.Sc. Informatics Engineering", detail: "UCAB · IEEE/ACM-aligned" },
+      { icon: GraduationCap, value: 19, suffix: "/20", label: "Thesis grade", detail: "PharmaMonitor — UCAB" },
     ],
   },
 
@@ -333,6 +333,8 @@ const content = {
     description:
       "Let's talk about how to turn it into a working product. I reply fast and work with clear deliverables.",
     cta: "Hire me on Upwork",
+    whatsappLabel: "Message me on WhatsApp",
+    whatsappText: "Hi Kleeders, I saw your site and I'd like to discuss a project",
     note: "Usually replies within a few hours — UTC-4, overlapping US business hours.",
   },
 

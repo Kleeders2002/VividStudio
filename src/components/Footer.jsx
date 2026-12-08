@@ -1,5 +1,5 @@
 import { Mail } from "lucide-react";
-import { LinkedinIcon, GithubIcon } from "./BrandIcons.jsx";
+import { LinkedinIcon, GithubIcon, WhatsappIcon } from "./BrandIcons.jsx";
 import { useLanguage } from "../i18n/LanguageContext.jsx";
 import { LINKS } from "../data/site.js";
 
@@ -34,6 +34,15 @@ export default function Footer() {
             className="transition-colors hover:text-cyan-400"
           >
             <GithubIcon className="h-4 w-4" />
+          </a>
+          <a
+            href={`https://wa.me/${LINKS.whatsapp}`}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="WhatsApp"
+            className="transition-colors hover:text-cyan-400"
+          >
+            <WhatsappIcon className="h-4 w-4" />
           </a>
           <a
             href={`mailto:${LINKS.email}`}

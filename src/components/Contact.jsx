@@ -1,10 +1,10 @@
 import { motion } from "framer-motion";
 import { Mail, ExternalLink } from "lucide-react";
-import { LinkedinIcon, GithubIcon } from "./BrandIcons.jsx";
+import { LinkedinIcon, GithubIcon, WhatsappIcon } from "./BrandIcons.jsx";
 import SectionHeading from "./SectionHeading.jsx";
 import Reveal from "./Reveal.jsx";
 import { useLanguage } from "../i18n/LanguageContext.jsx";
-import { LINKS } from "../data/site.js";
+import { LINKS, whatsappUrl } from "../data/site.js";
 
 export default function Contact() {
   const { content } = useLanguage();
@@ -42,13 +42,24 @@ export default function Contact() {
                   <ExternalLink className="h-4 w-4" />
                 </motion.a>
 
-                <a
-                  href={`mailto:${LINKS.email}`}
-                  className="inline-flex items-center gap-2 text-sm font-medium text-slate-300 transition-colors hover:text-cyan-400"
-                >
-                  <Mail className="h-4 w-4" />
-                  {LINKS.email}
-                </a>
+                <div className="flex flex-wrap items-center justify-center gap-x-6 gap-y-2">
+                  <a
+                    href={`mailto:${LINKS.email}`}
+                    className="inline-flex items-center gap-2 text-sm font-medium text-slate-300 transition-colors hover:text-cyan-400"
+                  >
+                    <Mail className="h-4 w-4" />
+                    {LINKS.email}
+                  </a>
+                  <a
+                    href={whatsappUrl(contact.whatsappText)}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-2 text-sm font-medium text-slate-300 transition-colors hover:text-emerald-400"
+                  >
+                    <WhatsappIcon className="h-4 w-4" />
+                    {contact.whatsappLabel}
+                  </a>
+                </div>
 
                 <p className="text-xs text-slate-500">{contact.note}</p>
 
