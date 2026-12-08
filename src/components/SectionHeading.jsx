@@ -1,6 +1,6 @@
-export default function SectionHeading({ kicker, title, description }) {
+export default function SectionHeading({ kicker, title, description, className = "" }) {
   return (
-    <div className="max-w-2xl">
+    <div className={`max-w-2xl ${className}`}>
       <p className="text-sm font-semibold uppercase tracking-widest text-cyan-400">
         {kicker}
       </p>

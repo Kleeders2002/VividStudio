@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import { Mail, ExternalLink } from "lucide-react";
+import { Mail } from "lucide-react";
 import { LinkedinIcon, GithubIcon, WhatsappIcon } from "./BrandIcons.jsx";
 import SectionHeading from "./SectionHeading.jsx";
 import Reveal from "./Reveal.jsx";
@@ -27,39 +27,29 @@ export default function Contact() {
                 kicker={contact.kicker}
                 title={contact.title}
                 description={contact.description}
+                className="mx-auto text-center"
               />
 
               <div className="mt-10 flex flex-col items-center gap-5">
                 <motion.a
-                  href={LINKS.upwork}
+                  href={whatsappUrl(contact.whatsappText)}
                   target="_blank"
                   rel="noopener noreferrer"
                   whileHover={{ scale: 1.05 }}
                   whileTap={{ scale: 0.97 }}
-                  className="inline-flex items-center gap-2 rounded-lg bg-cyan-400 px-8 py-3.5 text-sm font-semibold text-slate-950 shadow-lg shadow-cyan-500/20 transition-colors hover:bg-cyan-300"
+                  className="inline-flex items-center gap-2 rounded-lg bg-emerald-400 px-8 py-3.5 text-sm font-semibold text-slate-950 shadow-lg shadow-emerald-500/20 transition-colors hover:bg-emerald-300"
                 >
                   {contact.cta}
-                  <ExternalLink className="h-4 w-4" />
+                  <WhatsappIcon className="h-4 w-4" />
                 </motion.a>
 
-                <div className="flex flex-wrap items-center justify-center gap-x-6 gap-y-2">
-                  <a
-                    href={`mailto:${LINKS.email}`}
-                    className="inline-flex items-center gap-2 text-sm font-medium text-slate-300 transition-colors hover:text-cyan-400"
-                  >
-                    <Mail className="h-4 w-4" />
-                    {LINKS.email}
-                  </a>
-                  <a
-                    href={whatsappUrl(contact.whatsappText)}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-flex items-center gap-2 text-sm font-medium text-slate-300 transition-colors hover:text-emerald-400"
-                  >
-                    <WhatsappIcon className="h-4 w-4" />
-                    {contact.whatsappLabel}
-                  </a>
-                </div>
+                <a
+                  href={`mailto:${LINKS.email}`}
+                  className="inline-flex items-center gap-2 text-sm font-medium text-slate-300 transition-colors hover:text-cyan-400"
+                >
+                  <Mail className="h-4 w-4" />
+                  {LINKS.email}
+                </a>
 
                 <p className="text-xs text-slate-500">{contact.note}</p>
 

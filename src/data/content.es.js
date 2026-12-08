@@ -328,8 +328,7 @@ const content = {
     title: "¿Tienes un proyecto en mente?",
     description:
       "Hablemos de cómo convertirlo en un producto funcional. Respondo rápido y trabajo con entregas claras.",
-    cta: "Contrátame en Upwork",
-    whatsappLabel: "Escríbeme por WhatsApp",
+    cta: "Escríbeme por WhatsApp",
     whatsappText: "Hola Kleeders, vi tu sitio y quiero discutir un proyecto",
     note: "Suelo responder en cuestión de horas — UTC-4, horario compatible con EE.UU.",
   },

@@ -332,8 +332,7 @@ const content = {
     title: "Have a project in mind?",
     description:
       "Let's talk about how to turn it into a working product. I reply fast and work with clear deliverables.",
-    cta: "Hire me on Upwork",
-    whatsappLabel: "Message me on WhatsApp",
+    cta: "Message me on WhatsApp",
     whatsappText: "Hi Kleeders, I saw your site and I'd like to discuss a project",
     note: "Usually replies within a few hours — UTC-4, overlapping US business hours.",
   },
