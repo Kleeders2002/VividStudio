@@ -146,3 +146,27 @@ tech reales (compañeros UCAB, Akahl, clientes). Empezar por los sugeridos de UC
 - NO pagar Premium
 - NO conectar masivamente: solo personas reales
 - **NO mencionar Vivid Studio ni "Founder" en ninguna sección nueva** (decisión 18-dic-2026)
+
+## Plantillas de aplicación (creadas 18-dic, se usan desde el 19-dic)
+
+**1) Mensaje de aplicación (EN, adaptar [cargo] + 1 línea específica del job):**
+```
+Hi [Name],
+
+I saw your [Software Engineer] role and it matches what I build. I'm an Informatics Engineer (UCAB, Dec 2026) with two commercial products in production: a pricing portal (React + PostgreSQL, live on Render) and a subscription e-commerce platform (Next.js + FastAPI + Stripe). My thesis, PharmaMonitor, is an end-to-end IoT system validated by a 7-day pilot in a real pharmacy, graded 19/20.
+
+I'm based in Caracas (UTC-4 — full overlap with US East hours), I work great async and in writing, and I'm available full-time immediately.
+
+Portfolio: vividstudio.dev · GitHub: github.com/Kleeders2002
+
+Happy to discuss by chat or email — whatever works best for you. Thanks for your time!
+
+Kleeders Ortiz
+```
+
+**2) Mensaje a reclutador que aceptó la conexión (semana 2+):**
+```
+Hi [Name], thanks for connecting! Quick intro: I'm a recently graduated Software Engineer (UCAB, Dec 2026) building end-to-end products — web, mobile and IoT. Two commercial apps live in production (React/Next.js + FastAPI + PostgreSQL + Stripe). I'm looking for a full-time remote role — if you're hiring or know a team that is, I'd love to be considered. Portfolio: vividstudio.dev. Thanks!
+```
+
+**Checklist para elegir jobs:** ✅ Remote · ✅ Entry/Junior · ✅ publicada esta semana · ✅ dice "LATAM"/"global"/"contractor" (o no restringe país) · ✅ stack matchea (React/Node/Python/SQL) · ❌ "Must be located in US" · ❌ 5+ años · ❌ videollamada obligatoria en 1ª etapa (por ahora). Ritmo: 3-5/día desde el 19-dic.
