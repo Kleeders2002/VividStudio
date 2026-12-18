@@ -134,8 +134,10 @@ colocado a la derecha de esa zona.
 
 Meta **500+ en 3–4 semanas** · máx ~100 invitaciones/semana (20–25/día) · solo peers
 tech reales (compañeros UCAB, Akahl, clientes). Empezar por los sugeridos de UCAB.
-**Arranca MAÑANA de aplicar el checklist** — primero el perfil convierte, después
-el tráfico (hoy: 7 contactos y 0 apariciones en búsquedas).
+
+**Registro de métrica (invitaciones enviadas / conexiones totales):**
+- **18-dic-2026:** ~40 enviadas (día 1, sobre cuota — se detiene por hoy). Conexiones: 7 → en crecimiento.
+- Aceptación esperada UCAB: 50-80%. Retirar pendientes sin respuesta a las ~3 semanas.
 
 ## NO hacer en LinkedIn (por ahora)
 
