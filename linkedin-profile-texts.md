@@ -96,7 +96,7 @@ Graduated December 3, 2026. Thesis: PharmaMonitor — end-to-end IoT platform fo
 Top 3 fijadas: **Full-Stack Development · Internet of Things (IoT) · REST APIs**
 
 Agregar las que falten (los reclutadores filtran por skills — cada una suma un filtro):
-JavaScript · TypeScript · Python · **FastAPI** · React · **Next.js** · React Native · Node.js · PostgreSQL · MySQL · Git · GitHub · Expo · Arduino · ESP8266 · Firmware · Embedded Systems · Stripe API · Tailwind CSS · Prisma · Social Media Management
+JavaScript · TypeScript · Python · **FastAPI** · React · **Next.js** · React Native · Node.js · PostgreSQL · MySQL · Git · GitHub · Expo · Arduino · ESP8266 · Firmware · Embedded Systems · Stripe API · Tailwind CSS · Prisma · Social Media Management · **C# · ASP.NET** (estas dos, atadas SOLO a Vivax — agregadas 18-dic a petición de Kleeders: dan respaldo a la pasantía y entran en búsquedas .NET junior; decisión 29-sep de excluir C# del stack público aplica al SITIO y Upwork, no a LinkedIn)
 
 ## Open to work (configuración — paso 7)
 
