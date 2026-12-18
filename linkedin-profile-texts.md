@@ -33,11 +33,14 @@
 
 Hecho: URL personalizada ✓ · Foto ✓ · Open to work activado (solo reclutadores) ✓ · URL en `src/data/site.js` (commit fefb470) ✓
 
-## Titular (~180/220 caracteres)
+## Titular (152/220 caracteres)
 
 ```
-Software & IoT Developer — I build end-to-end products: hardware, API, web & mobile | Informatics Engineer, UCAB — thesis 19/20 | React · FastAPI · Node.js · React Native · ESP8266
+Software & IoT Engineer | End-to-End Web, Mobile & Embedded Systems | React, React Native, FastAPI, Node.js, ESP8266 | Informatics Engineer (UCAB '26)
 ```
+Versión propuesta por Kleeders el 18-dic-2026 (reemplaza la mía: "Software
+Engineer" y "Embedded Systems" son keywords de búsqueda de reclutadores; el
+19/20 ya vive en About y Educación).
 
 ## Acerca de
 
