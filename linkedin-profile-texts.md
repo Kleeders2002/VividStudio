@@ -40,6 +40,13 @@
 Hecho: URL personalizada ✓ · Foto ✓ · URL en `src/data/site.js` (commit fefb470) ✓
 **Siguiente paso (19-dic): invitaciones 20–25/día, empezar por sugeridos de UCAB.**
 
+### Pendiente 19-dic: sección DESTACADO (2 enlaces, después de la guía GitHub)
+1. `vividstudio.dev` — "Portfolio — Kleeders Ortiz" ✅ listo
+2. `github.com/Kleeders2002` — "GitHub" ⚠️ solo DESPUÉS de ejecutar `github-profile-setup.md` (el perfil está sin configurar hoy)
+3. *(opcional)* imagen hardware PharmaMonitor (`public/images/projects/proyecto-iot.png`)
+4. ❌ screenshot Akahl: SOLO con permiso (WhatsApp)
+Clics: Perfil → Añadir sección → Destacado → Añadir destacado → Enlace → título → Guardar. El 1º se muestra más grande.
+
 ## Titular (152/220 caracteres)
 
 ```
