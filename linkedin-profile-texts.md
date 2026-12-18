@@ -136,7 +136,8 @@ Meta **500+ en 3–4 semanas** · máx ~100 invitaciones/semana (20–25/día) �
 tech reales (compañeros UCAB, Akahl, clientes). Empezar por los sugeridos de UCAB.
 
 **Registro de métrica (invitaciones enviadas / conexiones totales):**
-- **18-dic-2026:** ~40 enviadas (día 1, sobre cuota — se detiene por hoy). Conexiones: 7 → en crecimiento.
+- **18-dic-2026:** ~40 enviadas hoy (65 históricas según el contador). **Contactos: 7 → 10** (primeros aceptados: Gustavo, Anthony, Andrés — ya aparecen como "contactos en común" en sugerencias). 43 siguiendo fuera de red. Nota: la caja "invitaciones pendientes" de la página Red = RECIBIDAS; las enviadas se ven en Gestionar → Enviadas.
+- Prioridad día 2 (19-dic): sugerencias CON contactos en común + peers con anillo #OpenToWork + egresados en empresas. Máx 20-25.
 - Aceptación esperada UCAB: 50-80%. Retirar pendientes sin respuesta a las ~3 semanas.
 
 ## NO hacer en LinkedIn (por ahora)
