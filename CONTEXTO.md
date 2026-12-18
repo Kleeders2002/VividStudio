@@ -183,10 +183,20 @@ Dos marcas bajo un mismo dominio, identidades separadas por públicos distintos:
 >   2026" en educación, **7 contactos, 0 apariciones en búsquedas**. Fecha Akahl
 >   Dev confirmada: **Jan 2026 – Present**. Secuencia: hoy checklist del perfil
 >   (~30 min) → mañana arrancan invites 20-25/día (reglas en el propio archivo).
+> - **✅ HECHO 18-dic (tarde): CHECKLIST LINKEDIN COMPLETO.** Titular nuevo
+>   (versión de Kleeders con keywords "Engineer"), About EN pegado, entrada
+>   Vivid Studio BORRADA + 4 experiencias (Akahl Dev ene-2026 Contract/Remoto ·
+>   Content Editor · PharmaMonitor/UCAB · Vivax "Prácticas"), educación
+>   "Graduated December 3, 2026", **24 skills** atadas por experiencia y
+>   reordenadas (el pin no está disponible en su cuenta → "Cambiar el orden"),
+>   open-to-work: descripción EN + Caracas/US/España/México/Canadá + En remoto +
+>   **solo técnicos de selección** (sin franja verde pública) + alertas on,
+>   banner v2 Canva subido, **perfil VERIFICADO (badge)**. ⚠️ Pendiente menor:
+>   confirmar inicio 2018 en educación.
 
 1. ✅ HECHO (16-oct): URL real de Upwork en `src/data/site.js` (botón del sitio → perfil público en vivo; solo queda LinkedIn, que llega con la tarea 3)
 2. ✅ TODO HECHO: buzón `kleeders@vividstudio.dev` creado y probado (1-oct) + 2FA del Gmail personal YA ESTABA ACTIVO desde 11-ene-2025 (descubierto 15-oct; 2 llaves de acceso + teléfono 2FA 0424-1739462 registrado; sugerencia menor: agregar teléfono de RECUPERACIÓN, 1 min)
-3. **LinkedIn — cuenta creada ✓** con `kleeders@vividstudio.dev`, URL `linkedin.com/in/kleedersortiz`, foto ✓, Open to work (solo reclutadores) ✓. **PENDIENTE (prioridad 18-dic, pivote a empleo remoto): aplicar checklist v4 de `linkedin-profile-texts.md`** — titular, About, 4 experiencias (SIN Vivid Studio/Founder), educación "Graduated", skills, banner, Open-to-Work config (cargos + Remote + Full-time), verificación. Luego invites 20-25/día
+3. ✅ **COMPLETO (18-dic-2026): perfil LinkedIn al 100%** — cuenta con `kleeders@vividstudio.dev`, URL `linkedin.com/in/kleedersortiz`, foto ✓, titular/About/4 experiencias (sin Vivid Studio ni Founder)/educación Graduated/24 skills ordenadas/open-to-work remoto solo-reclutadores/banner v2/verificación ✓. **Siguiente: invites 20-25/día desde el 19-dic** (reglas en `linkedin-profile-texts.md`)
 4. Configurar el perfil de GitHub: nombre "Kleeders Ortiz" + avatar + bio con link al portafolio + repo de perfil (Kleeders2002/Kleeders2002 con README) + pinner PharmaMonitorAPI/Web/App, Akahl-Cataloge, AkahlClub, VividStudio + README profesional en cada repo (la tesis trae capturas listas en los Apéndices H/I)
 5. ✅ COMPLETO (15-oct): perfil 100% + Portfolio publicada + Working style + 150 Connects + **badge IDV activo**. Payoneer: cuenta en registro, ticket 261003-009831 esperando soporte (solo afecta el COBRO, no las propuestas). **Restante: LAS PROPUESTAS — la métrica real (ver `estrategia-propuestas.md`)**
 6. Aprobar las 3 citas de testimonios con Alex, Penelope y Alejandra (+ subir foto `alejandra.png`)

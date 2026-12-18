@@ -11,27 +11,34 @@
 > · El titular de v3 se mantiene (nunca mencionó Vivid Studio ni Founder).
 >
 > **ESTADO REAL del perfil (screenshots 18-dic):** los textos v3 NUNCA se pegaron.
-> Hoy tiene: titular default "Founder & Developer en Vivid Studio" · SIN About ·
+> Hoy tenía: titular default "Founder & Developer en Vivid Studio" · SIN About ·
 > 1 sola experiencia (Founder Vivid Studio) · educación con texto viejo "Graduating
 > December 2026" · SIN skills · **7 contactos · 0 apariciones en búsquedas · 5
-> vistas la semana pasada.** La tarea de HOY es ejecutar el checklist completo.
+> vistas la semana pasada.**
+>
+> **✅ ESE MISMO DÍA (tarde) se ejecutó el checklist COMPLETO** — ver sección
+> "Pasos de HOY" más abajo. El perfil quedó 100%: titular, About, 4 experiencias
+> sin Vivid Studio, educación "Graduated", 24 skills ordenadas, open-to-work
+> (remoto, solo reclutadores), banner v2 y verificación. Único pendiente menor:
+> confirmar año de inicio UCAB (2018).
 >
 > Cuenta: `kleeders@vividstudio.dev` (Gmail personal como recuperación). Contenido EN INGLÉS.
 > URL: `linkedin.com/in/kleedersortiz` ✓ · Foto ✓ · Open to work ✓ (solo reclutadores, Caracas +4)
 > Banner: `linkedin-banner.png` (esta carpeta, 1584×396).
 
-## Pasos de HOY (~30 min, en orden)
+## Pasos de HOY — ✅ TODOS EJECUTADOS EL 18-DIC-2026 (tarde)
 
-- [ ] 1. **Titular** → pegar el de abajo (hoy dice "Founder & Developer en Vivid Studio")
-- [ ] 2. **About** → pegar el de abajo (está vacío)
-- [ ] 3. **Banner** → subir `linkedin-banner.png` (esta carpeta)
-- [ ] 4. **Experiencias** → **BORRAR** la entrada "Founder & Developer — Vivid Studio" y pegar las 4 de abajo (fecha Akahl Dev confirmada: **Jan 2026**)
-- [ ] 5. **Educación** → corregir la descripción (dice "Graduating December 2026" → pegar la de abajo)
-- [ ] 6. **Skills** → top 3 fijadas + agregar las que falten
-- [ ] 7. **Open to work** → configurar cargos, Remote y Full-time (abajo)
-- [ ] 8. **Verificar perfil** → badge "Verificar en 2 minutos" (gratis)
+- [x] 1. **Titular** → ✅ pegado el de Kleeders (v4.1, keywords "Engineer")
+- [x] 2. **About** → ✅ pegado completo (EN, "Open to full-time remote roles")
+- [x] 3. **Banner** → ✅ subido v2 de Canva (ilustración dev + texto centrado para recorte mobile)
+- [x] 4. **Experiencias** → ✅ Vivid Studio BORRADA + 4 puestos creados (Akahl Dev ene-2026 Contract/Remoto, Content Editor Part-time, PharmaMonitor UCAB, Vivax "Prácticas") — con "Notificar a tu red" APAGADO
+- [x] 5. **Educación** → ✅ descripción actualizada "Graduated December 3, 2026…" · ⚠️ sigue pendiente confirmar el inicio 2018
+- [x] 6. **Skills** → ✅ 24 agregadas y atadas por experiencia (el PIN no está disponible en su cuenta → se usó "Cambiar el orden": Full Stack · IoT · REST · React.js · Python · Node.js · FastAPI arriba)
+- [x] 7. **Open to work** → ✅ descripción EN (Software Engineer · Full-Stack · Backend · IoT · Web Dev) + Caracas/US/España/México/Canadá + **En remoto** + **solo técnicos de selección** (sin franja verde pública; reclutadores sí lo ven) + alertas activadas
+- [x] 8. **Verificar perfil** → ✅ badge obtenido (18-dic)
 
-Hecho: URL personalizada ✓ · Foto ✓ · Open to work activado (solo reclutadores) ✓ · URL en `src/data/site.js` (commit fefb470) ✓
+Hecho: URL personalizada ✓ · Foto ✓ · URL en `src/data/site.js` (commit fefb470) ✓
+**Siguiente paso (19-dic): invitaciones 20–25/día, empezar por sugeridos de UCAB.**
 
 ## Titular (152/220 caracteres)
 
@@ -93,7 +100,12 @@ Graduated December 3, 2026. Thesis: PharmaMonitor — end-to-end IoT platform fo
 
 ## Skills
 
-Top 3 fijadas: **Full-Stack Development · Internet of Things (IoT) · REST APIs**
+⚠️ El **PIN** no está disponible en su cuenta (18-dic) → se fijó el orden con
+**"Cambiar el orden"**: 1 Desarrollo Full Stack · 2 Internet de las cosas ·
+3 REST · 4 React.js · 5 Python · 6 Node.js · 7 FastAPI · 8 TypeScript ·
+9 JavaScript · 10 Next.js · 11 PostgreSQL · 12 React Native · 13 Sistemas
+embebidos · 14 Tailwind CSS · 15 Git · 16 GitHub · 17 Expo · 18 Arduino ·
+19 Stripe · 20 MySQL · 21 C# · 22 ASP.NET · 23 Arduino IDE · 24 Marketing de redes sociales
 
 Agregar las que falten (los reclutadores filtran por skills — cada una suma un filtro):
 JavaScript · TypeScript · Python · **FastAPI** · React · **Next.js** · React Native · Node.js · PostgreSQL · MySQL · Git · GitHub · Expo · Arduino · ESP8266 · Firmware · Embedded Systems · Stripe API · Tailwind CSS · Prisma · Social Media Management · **C# · ASP.NET** (estas dos, atadas SOLO a Vivax — agregadas 18-dic a petición de Kleeders: dan respaldo a la pasantía y entran en búsquedas .NET junior; decisión 29-sep de excluir C# del stack público aplica al SITIO y Upwork, no a LinkedIn)
