@@ -107,11 +107,16 @@ JavaScript · TypeScript · Python · **FastAPI** · React · **Next.js** · Rea
 
 ## Banner
 
-`linkedin-banner.png` (esta carpeta) — 1584×396, fondo slate del sitio con glows
-cyan→violet, nombre + rol + vividstudio.dev. El avatar tapa la esquina inferior
-izquierda: el texto está colocado a la derecha de esa zona.
-El banner menciona vividstudio.dev y SE QUEDA: es el portafolio que respalda la
-candidatura; la señal de "fundador ocupado" era el cargo "Founder", no el dominio.
+**v2 (18-dic-2026) — la que se sube:** banner nuevo hecho por Kleeders en Canva —
+fondo blanco, blob violeta con ilustración, "KLEEDERS ORTIZ / SOFTWARE & IoT
+ENGINEER" + teléfono + kleeders@vividstudio.dev + foto suya a la derecha.
+⚠️ Parking lot v3: ilustración es de *diseñador gráfico* (pen tool) — cambiar por
+algo de código/laptop; y quitar la foto (duplica al avatar). No bloquea, ya subido.
+
+**v1 (respaldo):** `linkedin-banner.png` (esta carpeta) — 1584×396, fondo slate
+con glows cyan→violet, "Software & IoT Developer · Hardware · API · Web · Mobile"
++ vividstudio.dev. El avatar tapa la esquina inferior izquierda: el texto está
+colocado a la derecha de esa zona.
 
 ## Contactos (reglas ya definidas)
 
