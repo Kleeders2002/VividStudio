@@ -1,7 +1,7 @@
 # CONTEXTO COMPLETO — Proyecto Vivid Studio / Vivid Studio Bazar
 
 > **Fuente única de verdad del proyecto.** Si algo estructural cambia, actualizar
-> este archivo y commitear. Última actualización: **1 de octubre de 2026**.
+> este archivo y commitear. Última actualización: **18 de diciembre de 2026**.
 
 ---
 
@@ -11,7 +11,7 @@
 - **DECISIÓN FINAL de nombre público (cierra cualquier versión anterior):** uso **"Kleeders Ortiz"** en TODO — Upwork, sitio web, correo principal, verificación de identidad (IDV) y método de pago. Descarté "Esteban Ortiz" como principal porque, siendo nombre parcial válido, podía generar fricción frente a mi cédula, mi cuenta de Upwork existente y mi futuro método de cobro. La discrepancia de nombres es causa real y documentada de bloqueos de cuenta en Upwork. Prioricé cero riesgo sobre un nombre "más fácil de pronunciar".
 - **Graduación:** 3 de diciembre de 2026, Ingeniería en Informática, **UCAB** (Universidad Católica Andrés Bello, Venezuela — privada, alto prestigio; pensum renovado 2023 alineado con IEEE/ACM).
 - **Trabajo de Grado: PharmaMonitor** — "Sistema IoT y Plataformas Web para el Control y Seguimiento Automatizado de Condiciones Ambientales en el Almacenamiento Farmacéutico". Defendido el **4-may-2026**, calificación del jurado: **19/20** (tutor: Manuel Eduardo Peña Pernía). Stack: firmware ESP8266 (DHT22 + BMP180 + BH1750 + LEDs WS2811, Arduino IDE), API REST **FastAPI** (Python, SQLModel) en 3 capas API-Led, **PostgreSQL en Neon**, web **React.js** en Vercel, backend en **Render**, móvil **React Native + Expo** con notificaciones locales persistentes (APK vía Expo Build). **Validado con prueba piloto de 7 días en una farmacia real monitoreando insulina humana: 1,008 lecturas con 100% de completitud, alerta crítica real detectada y notificada en <3 segundos** (excursión a 8.4°C por apertura de cámara frigorífica, detectada por el salto de luminosidad 3→165 lux — validación cruzada entre sensores). Costo del circuito: ~USD 20. Metodología: Scrum (8 sprints, dic-2024 → ene-2026) + Cascada para el hardware. Repos públicos en GitHub: PharmaMonitorAPI / PharmaMonitorWeb / PharmaMonitorApp. El PDF de la tesis incluye capturas de las interfaces (Apéndices H/I) reutilizables para READMEs y portfolio.
-- **Trabajo actual:** edición de posts/reels para **Akahl Style** (marca real de trajes a medida, Caracas/Miami), ~**$500/mes**, desde **2024**. Proyectos construidos para ellos: **Akahl Catalogue** (portal de precios de telas/trajes, en producción) y **Akahl Club** (e-commerce por suscripción con Stripe para ebooks/videos premium — construido y entregado, **aún sin lanzar**).
+- **Trabajo actual:** edición de posts/reels para **Akahl Style** (marca real de trajes a medida, Caracas/Miami), **$530/mes**, desde **2024**. ⚠️ **18-dic-2026: rebajaron el sueldo $20/mes** (venía de $550) y el aguinaldo de diciembre fue **$40**. Proyectos construidos para ellos: **Akahl Catalogue** (portal de precios de telas/trajes, en producción) y **Akahl Club** (e-commerce por suscripción con Stripe para ebooks/videos premium — construido y entregado, **aún sin lanzar**).
 - **NUEVO proyecto web para AKAHL (14-oct-2026):** rediseño de la landing `start-your-transformation` de akahlstyle.com con Amelia + plan de salida de GoHighLevel. Trato cerrado en **$200** (11-oct). ⚠️ **14-oct: el cliente anuncia que habló con alguien más barato — trato en pausa.** Respuesta: puerta abierta sin igualar precio; si reabren → depósito $100 antes de codear; si regresan a rescatar → re-cotizar $250–300. Detalles y lecciones: **`CONTEXTO-AKAHL-WEB.md`** (en la raíz de este repo).
 - **Meta:** superar **$1000/mes** con desarrollo/IoT, sin jornadas de 12h, con tiempo real para mí.
 - **Inglés: básico.** Entiendo si me hablan despacio; puedo hablar pero con muchos errores y lento. Estrategia completa en la sección 10.
@@ -173,10 +173,20 @@ Dos marcas bajo un mismo dominio, identidades separadas por públicos distintos:
 >   `site.js` → primeras 5 propuestas (hispanos + inglés escrito, nicho IoT).
 > - Recordar: WhatsApp a Akahl (permiso tarjetas Catalogue/Club) + verificar
 >   Overview pegado + aclarar año de inicio de Catalogue (2025 vs 2026).
+> - **🔄 PIVOTE 18-dic-2026 — PRIORIDAD: EMPLEO REMOTO FULL-TIME BIEN PAGADO vía LinkedIn**
+>   (disparador: Akahl rebajó el sueldo a **$530/mes**; aguinaldo dic: $40; graduación
+>   3-dic ya efectiva). Perfil **SIN "Founder" y SIN "Vivid Studio"** — que el
+>   reclutador no piense que está ocupado en su empresa; contenido **100% en
+>   inglés**; textos v4 en `linkedin-profile-texts.md`. Estado real del perfil
+>   (screenshots 18-dic): titular default "Founder & Developer en Vivid Studio",
+>   sin About, sin skills, 1 sola experiencia, texto viejo "Graduating December
+>   2026" en educación, **7 contactos, 0 apariciones en búsquedas**. Fecha Akahl
+>   Dev confirmada: **Jan 2026 – Present**. Secuencia: hoy checklist del perfil
+>   (~30 min) → mañana arrancan invites 20-25/día (reglas en el propio archivo).
 
 1. ✅ HECHO (16-oct): URL real de Upwork en `src/data/site.js` (botón del sitio → perfil público en vivo; solo queda LinkedIn, que llega con la tarea 3)
 2. ✅ TODO HECHO: buzón `kleeders@vividstudio.dev` creado y probado (1-oct) + 2FA del Gmail personal YA ESTABA ACTIVO desde 11-ene-2025 (descubierto 15-oct; 2 llaves de acceso + teléfono 2FA 0424-1739462 registrado; sugerencia menor: agregar teléfono de RECUPERACIÓN, 1 min)
-3. **Crear LinkedIn** registrado CON `kleeders@vividstudio.dev` (Gmail personal como correo de recuperación; con ImprovMX las notificaciones llegan solas al Gmail) → URL personalizada `linkedin.com/in/kleedersortiz` → perfil EN INGLÉS: titular propuesto "Software & IoT Developer · I build end-to-end products: hardware, API, web & mobile", about espejo del portafolio, experiencias (Founder Vivid Studio / Web Developer Akahl / Content Editor Akahl), UCAB 2018–2026, skills top 3 fijadas (Full-Stack, IoT, REST APIs), "Open to work" activado, foto headshot (fondo liso, luz frontal) → URL final a `site.js`. Los textos los redacta Claude. Tiempo total: 1-2h, no más
+3. **LinkedIn — cuenta creada ✓** con `kleeders@vividstudio.dev`, URL `linkedin.com/in/kleedersortiz`, foto ✓, Open to work (solo reclutadores) ✓. **PENDIENTE (prioridad 18-dic, pivote a empleo remoto): aplicar checklist v4 de `linkedin-profile-texts.md`** — titular, About, 4 experiencias (SIN Vivid Studio/Founder), educación "Graduated", skills, banner, Open-to-Work config (cargos + Remote + Full-time), verificación. Luego invites 20-25/día
 4. Configurar el perfil de GitHub: nombre "Kleeders Ortiz" + avatar + bio con link al portafolio + repo de perfil (Kleeders2002/Kleeders2002 con README) + pinner PharmaMonitorAPI/Web/App, Akahl-Cataloge, AkahlClub, VividStudio + README profesional en cada repo (la tesis trae capturas listas en los Apéndices H/I)
 5. ✅ COMPLETO (15-oct): perfil 100% + Portfolio publicada + Working style + 150 Connects + **badge IDV activo**. Payoneer: cuenta en registro, ticket 261003-009831 esperando soporte (solo afecta el COBRO, no las propuestas). **Restante: LAS PROPUESTAS — la métrica real (ver `estrategia-propuestas.md`)**
 6. Aprobar las 3 citas de testimonios con Alex, Penelope y Alejandra (+ subir foto `alejandra.png`)
@@ -187,5 +197,5 @@ Dos marcas bajo un mismo dominio, identidades separadas por públicos distintos:
 11. `akahl-club.png` screenshot real + permiso de Akahl para repos públicos + escaneo de historial
 12. Piloto QR + dedicatorias (automatizado) tras validar 5-10 llaveros
 13. ✅ HECHO (verificado 3-oct): `vividstudio.dev` conectado a Vercel y funcionando (200, redirige a www)
-14. 3-dic-2026: "graduating" → "graduated" en ambos idiomas
+14. ✅ HECHO (commit `fefb470`, pre-18-dic): "graduating" → "graduated" en ambos idiomas del sitio
 15. **Acto de grado UCAB 3-dic (5:00 p.m., #112 en la lista):** plan de fotos recomendado **B de Foto Self Color $235** (el A no incluye fotos digitales — el C son adornos; decisión 14-oct). Pago SOLO 23–27/11 (Zelle/divisas/pago móvil). Medición toga **01/12** (turno tarde) · Misa 02/12 2pm · Firma acta + ensayo 02/12 3:30pm · Llegar 1pm el día del acto · Máx 3 familiares. **OBLIGATORIO: llenar encuestas en secretariaenlinea ANTES de pagar el derecho de grado (5 U.C., aparte) o hay retención y no firma el acta.** Encuesta de egresado ya respondida (emprendimiento: Vivid Studio; trabajo: Akahl) — 14-oct

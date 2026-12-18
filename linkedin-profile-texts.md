@@ -1,106 +1,125 @@
 # Perfil de LinkedIn — textos para copiar y pegar
 
-> **v2 — 8-dic-2026:** actualizado a GRADUADO (dic-2026) con nota 19/20, agregado
-> WhatsApp al About y banner generado (`linkedin-banner.png` en esta carpeta).
-> Cuenta registrada CON `kleeders@vividstudio.dev` (Gmail personal como recuperación).
-> Perfil EN INGLÉS. URL personalizada: `linkedin.com/in/kleedersortiz` ✓ ACTIVA
-> Foto: headshot ya subida ✓
+> **v4 — 18-dic-2026** (pivote a empleo remoto). Cambios sobre v3:
+> · **ELIMINADA la entrada "Founder & Developer — Vivid Studio"** (decisión de
+>   Kleeders 18-dic: que el reclutador no piense que está ocupado con su propia
+>   empresa → señal de disponibilidad total. El período 2026→hoy lo cubre la
+>   entrada de Akahl Dev). Quedan **4 entradas**.
+> · About: "Open to" ahora dice **full-time remote roles** (pivote: empleo, no freelance).
+> · Skills: +FastAPI y +Next.js (defendibles con PharmaMonitor y Akahl Club).
+> · Educación: "Graduated December 3, 2026" (ya se graduó).
+> · El titular de v3 se mantiene (nunca mencionó Vivid Studio ni Founder).
+>
+> **ESTADO REAL del perfil (screenshots 18-dic):** los textos v3 NUNCA se pegaron.
+> Hoy tiene: titular default "Founder & Developer en Vivid Studio" · SIN About ·
+> 1 sola experiencia (Founder Vivid Studio) · educación con texto viejo "Graduating
+> December 2026" · SIN skills · **7 contactos · 0 apariciones en búsquedas · 5
+> vistas la semana pasada.** La tarea de HOY es ejecutar el checklist completo.
+>
+> Cuenta: `kleeders@vividstudio.dev` (Gmail personal como recuperación). Contenido EN INGLÉS.
+> URL: `linkedin.com/in/kleedersortiz` ✓ · Foto ✓ · Open to work ✓ (solo reclutadores, Caracas +4)
+> Banner: `linkedin-banner.png` (esta carpeta, 1584×396).
 
-## Orden de pasos (lo que falta, ~15 min)
+## Pasos de HOY (~30 min, en orden)
 
-1. **Titular** (reemplaza "Founder & Developer en Vivid Studio" — texto abajo)
-2. **Acerca de / About** (LinkedIn dice: 3,9x más vistas con extracto — texto abajo)
-3. **Banner**: subir `linkedin-banner.png` (1584×396, paleta del sitio, ya generado)
-4. **Experiencia (5)** — textos abajo. ⚠️ Confirmar fechas reales antes de pegar:
-   Akahl contenido dice "Jan 2024" pero dijiste "desde 2023"; Catalogue 2025 vs 2026
-5. **Educación** — actualizar línea de tesis (abajo; ahora SÍ graduado)
-6. **Skills** — top 3 fijadas + agregar faltantes (lista abajo)
-7. **Verificar perfil** — badge "Verificar en 2 minutos" (gratis, da trust)
-8. Contactos: primero los sugeridos de UCAB (compañeros reales) — dentro de las
-   reglas ya codificadas (100 invites/sem, 20-25/día, solo peers tech)
+- [ ] 1. **Titular** → pegar el de abajo (hoy dice "Founder & Developer en Vivid Studio")
+- [ ] 2. **About** → pegar el de abajo (está vacío)
+- [ ] 3. **Banner** → subir `linkedin-banner.png` (esta carpeta)
+- [ ] 4. **Experiencias** → **BORRAR** la entrada "Founder & Developer — Vivid Studio" y pegar las 4 de abajo (fecha Akahl Dev confirmada: **Jan 2026**)
+- [ ] 5. **Educación** → corregir la descripción (dice "Graduating December 2026" → pegar la de abajo)
+- [ ] 6. **Skills** → top 3 fijadas + agregar las que falten
+- [ ] 7. **Open to work** → configurar cargos, Remote y Full-time (abajo)
+- [ ] 8. **Verificar perfil** → badge "Verificar en 2 minutos" (gratis)
 
-## Titular (220 chars max — actualizado a graduado)
+Hecho: URL personalizada ✓ · Foto ✓ · Open to work activado (solo reclutadores) ✓ · URL en `src/data/site.js` (commit fefb470) ✓
+
+## Titular (~180/220 caracteres)
 
 ```
 Software & IoT Developer — I build end-to-end products: hardware, API, web & mobile | Informatics Engineer, UCAB — thesis 19/20 | React · FastAPI · Node.js · React Native · ESP8266
 ```
 
-## Acerca de (About — actualizado: graduado + WhatsApp)
+## Acerca de
 
 ```
 I build complete products: the hardware, the API, the web app and the mobile app.
 
-I'm a software developer with a B.Sc. in Informatics Engineering from UCAB (graduated December 2026 — thesis graded 19/20). My thesis project, PharmaMonitor, is a real IoT system that ran a 7-day pilot in an actual pharmacy: ESP8266 sensors monitoring refrigerated insulin storage, a FastAPI + PostgreSQL backend, a React web dashboard and a React Native mobile app. The pilot collected 1,008 readings with 100% completeness and detected and notified a critical temperature alert in under 3 seconds.
+I'm a software developer with a B.Sc. in Informatics Engineering from UCAB (graduated December 2026, thesis graded 19/20). My thesis project, PharmaMonitor, is a real IoT system that ran a 7-day pilot in an actual pharmacy: ESP8266 sensors monitoring refrigerated insulin storage, a FastAPI + PostgreSQL backend, a React web dashboard and a React Native mobile app. The pilot collected 1,008 readings with 100% completeness and detected and notified a critical temperature alert (8.4 °C) in under 3 seconds.
 
-I also ship commercial software: Akahl Catalogue, a fabric price-catalog portal live in production, and Akahl Club, a Stripe-based subscription e-commerce platform (ready for launch). Since 2023 I've also run content and social media for Akahl Style — the same eye for clear communication I put into every interface I build.
+I also ship commercial software: Akahl Catalogue, a price-catalog portal live in production, and Akahl Club, a Stripe-based subscription e-commerce platform ready for launch. Since January 2024 I've also handled content and social media for Akahl Style — the same eye for clear communication I put into every interface I build.
 
-What I work with: IoT (ESP8266/Arduino) · Python/FastAPI · Node.js · PostgreSQL · React · React Native (Expo) · Tailwind CSS · Stripe · Render/Vercel.
+What I work with: IoT (ESP8266/Arduino) · Python / FastAPI · Node.js · PostgreSQL · React · React Native (Expo) · Tailwind CSS · Stripe · Render / Vercel.
+
+Open to full-time remote roles — software engineer, full-stack developer, or IoT developer.
 
 📩 kleeders@vividstudio.dev · 🌐 vividstudio.dev · 💬 WhatsApp +58 424-1739462
 ```
 
-## Experiencia (5 entradas — iguales que Upwork, coherencia total)
+## Experiencia (4 entradas — SIN Vivid Studio, decisión 18-dic)
 
-**1) Founder & Developer — Vivid Studio** · Aug 2026 – Present
-```
-Freelance studio for web, mobile and IoT products. End-to-end delivery: hardware, API, web and mobile. vividstudio.dev
-```
-
-**2) Full-Stack Web Developer — Akahl Style** · ⚠️ confirmar inicio (Jan 2026?) – Present
+**1) Full-Stack Web Developer — Akahl Style** · Jan 2026 – Present · Contract
 ```
 Built Akahl Catalogue — a price-catalog portal for custom suits and fabrics, live in production — and Akahl Club, a Stripe-based subscription e-commerce platform for premium content (ready for launch).
 ```
+✅ Fecha confirmada por Kleeders (18-dic): **enero 2026** — coincide con Upwork; historia limpia: 11 meses de dev comercial antes de graduarse.
 
-**3) Content Editor — Akahl Style** · ⚠️ confirmar inicio (2023 o Jan 2024) – Present
+**2) Content Editor — Akahl Style** · Jan 2024 – Present · Part-time
 ```
 Create and edit posts and reels for the brand's social media accounts (TikTok, Instagram, Pinterest).
 ```
 
-**4) Full-Stack & IoT Software Engineer — UCAB / PharmaMonitor** · Dec 2024 – May 2026
+**3) Full-Stack & IoT Software Engineer — UCAB / PharmaMonitor** · Dec 2024 – May 2026
 ```
-Designed and built PharmaMonitor, an end-to-end IoT platform for pharmaceutical cold-chain storage: FastAPI + PostgreSQL API, React dashboard, React Native app and ESP8266 firmware. Validated with a 7-day live pilot (1,008 readings, 100% integrity, critical alerts in under 3 seconds). Graded 19/20.
+Designed and built PharmaMonitor, an end-to-end IoT platform for pharmaceutical cold-chain storage: ESP8266 firmware, FastAPI + PostgreSQL API, React dashboard and React Native app. Validated with a 7-day live pilot in a real pharmacy: 1,008 readings with 100% integrity and a critical 8.4 °C temperature alert notified in under 3 seconds. Graded 19/20.
 ```
 
-**5) Software Development Intern — Laboratorios Vivax Pharmaceuticals C.A.** · Feb 2024 – Apr 2024
+**4) Software Development Intern — Laboratorios Vivax Pharmaceuticals C.A.** · Feb 2024 – Apr 2024
 ```
-Built an internal system for submitting and tracking support requests, developed in C# / ASP.NET.
+Built an internal system for submitting and tracking support requests (C# / ASP.NET).
 ```
+
+Nota: al borrar la entrada de Vivid Studio, el logo del intro pasa de "Vivid Studio" al de Akahl/UCAB — correcto y deseado.
 
 ## Educación
 
-**Universidad Católica Andrés Bello (UCAB)** · Bachelor's Degree in Informatics Engineering · 2018–2026
+**Universidad Católica Andrés Bello (UCAB)** · Bachelor's Degree in Informatics Engineering · 2018 – 2026
 ```
-Thesis: PharmaMonitor — end-to-end IoT platform for pharmaceutical cold-chain monitoring (firmware, API, web, mobile). Graded 19/20. Graduated December 2026.
+Graduated December 3, 2026. Thesis: PharmaMonitor — end-to-end IoT platform for pharmaceutical cold-chain monitoring (firmware, API, web, mobile). Graded 19/20.
 ```
+⚠️ Confirmar que 2018 sea el año real de inicio antes de pegar.
 
 ## Skills
 
 Top 3 fijadas: **Full-Stack Development · Internet of Things (IoT) · REST APIs**
 
-Agregar si faltan (recruiters filtran por skills — más = más filtros matchean):
-TypeScript, Git, GitHub, MySQL, Expo, ESP32, Firmware, Embedded Systems, Stripe API, Tailwind CSS, Prisma, Social Media Management
+Agregar las que falten (los reclutadores filtran por skills — cada una suma un filtro):
+JavaScript · TypeScript · Python · **FastAPI** · React · **Next.js** · React Native · Node.js · PostgreSQL · MySQL · Git · GitHub · Expo · Arduino · ESP8266 · Firmware · Embedded Systems · Stripe API · Tailwind CSS · Prisma · Social Media Management
+
+## Open to work (configuración — paso 7)
+
+- **Cargos:** Software Engineer · Full-Stack Developer · Backend Developer · IoT Developer · Web Developer
+- **Ubicaciones:** **Remote** (agregarla si falta) + Caracas
+- **Tipo de empleo:** **Full-time** (Contract opcional como segundo)
+- **Visibilidad:** solo reclutadores ✓ (ya está así — correcto: Akahl no ve la franja verde)
 
 ## Banner
 
 `linkedin-banner.png` (esta carpeta) — 1584×396, fondo slate del sitio con glows
-cyan→violet, nombre + rol + vividstudio.dev. El avatar de LinkedIn tapa la esquina
-inferior izquierda: el texto del banner está colocado a la derecha de esa zona.
+cyan→violet, nombre + rol + vividstudio.dev. El avatar tapa la esquina inferior
+izquierda: el texto está colocado a la derecha de esa zona.
+El banner menciona vividstudio.dev y SE QUEDA: es el portafolio que respalda la
+candidatura; la señal de "fundador ocupado" era el cargo "Founder", no el dominio.
 
-## Checklist de estado (8-dic)
+## Contactos (reglas ya definidas)
 
-- [x] URL personalizada `kleedersortiz` — activa
-- [x] Foto — subida
-- [x] "Open to work" — activo (modo reclutadores, Caracas y 4 más)
-- [ ] Titular — pegar el de arriba (hoy dice "Founder & Developer en Vivid Studio")
-- [ ] About — pegar (LinkedIn lo marca como pendiente: 3,9x vistas)
-- [ ] Banner — subir `linkedin-banner.png`
-- [ ] Experiencias (5) + Educación — pegar textos (⚠️ confirmar fechas Akahl)
-- [ ] Skills faltantes
-- [ ] Verificación del perfil (2 min)
-- [x] URL en `src/data/site.js` — HECHO (commit fefb470)
+Meta **500+ en 3–4 semanas** · máx ~100 invitaciones/semana (20–25/día) · solo peers
+tech reales (compañeros UCAB, Akahl, clientes). Empezar por los sugeridos de UCAB.
+**Arranca MAÑANA de aplicar el checklist** — primero el perfil convierte, después
+el tráfico (hoy: 7 contactos y 0 apariciones en búsquedas).
 
 ## NO hacer en LinkedIn (por ahora)
 
-- NO publicar posts aún (después del primer contrato se define la estrategia de contenido)
+- NO publicar posts (la estrategia de contenido se define después del primer contrato)
 - NO pagar Premium
-- NO conectar a diestra y siniestra: solo personas reales (compañeros UCAB, Akahl, clientes)
+- NO conectar masivamente: solo personas reales
+- **NO mencionar Vivid Studio ni "Founder" en ninguna sección nueva** (decisión 18-dic-2026)
