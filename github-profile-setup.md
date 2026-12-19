@@ -1,9 +1,18 @@
 # GitHub Profile Setup — Guía completa de ejecución (26-oct-2026)
 
-> Objetivo: que cualquier reclutador/cliente que entre a github.com/Kleeders2002 vea
-> un perfil profesional de developer con productos reales — en 45-60 minutos.
-> Pre-requisito: auditoría de seguridad COMPLETA ✅ (9 repos limpios, cero secretos
-> en toda la historia de git — verificado 26-oct con escaneo de .env y secretos).
+> ⚡ **AUDITORÍA REAL (19-dic-2026, vía API pública de GitHub):** la guía está
+> ~80% ejecutada — perfil (name/bio/location/blog) ✅ · avatar headshot ✅ ·
+> repo Kleeders2002/Kleeders2002 con README ✅ (versión mejorada) ·
+> descripciones+topics en 6 repos ✅ · homepages Vercel ✅.
+> **FALTAN:** (1) READMEs internos — PharmaMonitorAPI sin README, App sin README
+> (default branch: `master`), Web con el default de CRA → los redacta y pushea
+> Claude; (2) **PINS** → navegador: PharmaMonitorAPI/Web/App + VividStudio +
+> AkahlClub (⚠️ el repo "PharmaMonitor" del paso 4 NO existe — 404, sáltalo);
+> (3) Settings→Emails: confirmar "Block command line pushes" ON; (4) permiso
+> WhatsApp de Akahl (Club/Catalogue ya están PÚBLICOS).
+> Ya no hace falta instalar gh CLI — lo único API-only que quedaba eran los pins
+> (2 min de navegador). Pre-requisito original: auditoría de seguridad ✅
+> (9 repos limpios, cero secretos — verificado 26-oct).
 
 ---
 

@@ -98,7 +98,7 @@ Dos marcas bajo un mismo dominio, identidades separadas por públicos distintos:
 5. Aprobar/reemplazar las 3 citas de testimonios (sección 6).
 6. Después del 3-dic-2026: "graduating" → "graduated".
 
-**Nota GitHub (29-sep):** el perfil existe (16 repos públicos) pero está SIN configurar: sin nombre, sin bio, sin avatar. Pendiente: poner nombre "Kleeders Ortiz", avatar, bio, y fijar (pin) los mejores repos — VividStudio, Akahl-Cataloge, AkahlClub, VividStudioBazar, PharmaMonitor{API,Web,App} (ninguno tiene descripción). **Seguridad/permisos:** los .env.example públicos están limpios ✅ (solo placeholders), PERO falta (a) confirmar con Akahl que sus repos pueden estar públicos y (b) escanear el historial git por .env borrados: `git log --all --full-history -- "*.env"` en cada repo (un secreto borrado sigue vivo en el historial).
+**Nota GitHub (ACTUALIZADA 19-dic, auditoría vía API pública):** el perfil está **~80% configurado** — name/bio/location/blog ✅, avatar headshot ✅, repo de perfil con README ✅, descripciones+topics en 6 repos ✅, homepages Vercel ✅. **Faltan:** READMEs internos de PharmaMonitor{API,Web,App} (API sin README, App sin README/master, Web con default CRA — los redacta Claude), pins en navegador (el repo "PharmaMonitor" de la guía NO existe), confirmar "Block command line pushes" en Settings→Emails, y permiso de Akahl para sus repos públicos (Club/Catalogue ya visibles). Seguridad: 9 repos escaneados sin secretos (26-oct); commits firman como Kleeders Ortiz + noreply desde esa fecha.
 
 ## 8. Correo profesional
 
