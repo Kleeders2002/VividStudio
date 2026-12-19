@@ -98,7 +98,7 @@ Dos marcas bajo un mismo dominio, identidades separadas por públicos distintos:
 5. Aprobar/reemplazar las 3 citas de testimonios (sección 6).
 6. Después del 3-dic-2026: "graduating" → "graduated".
 
-**Nota GitHub (ACTUALIZADA 19-dic, auditoría vía API pública):** el perfil está **~80% configurado** — name/bio/location/blog ✅, avatar headshot ✅, repo de perfil con README ✅, descripciones+topics en 6 repos ✅, homepages Vercel ✅. **Faltan:** READMEs internos de PharmaMonitor{API,Web,App} (API sin README, App sin README/master, Web con default CRA — los redacta Claude), pins en navegador (el repo "PharmaMonitor" de la guía NO existe), confirmar "Block command line pushes" en Settings→Emails, y permiso de Akahl para sus repos públicos (Club/Catalogue ya visibles). Seguridad: 9 repos escaneados sin secretos (26-oct); commits firman como Kleeders Ortiz + noreply desde esa fecha.
+**Nota GitHub (EJECUTADO 19-dic con gh CLI):** perfil completo ✅ — name/bio/location/blog/avatar/repo-perfil/descripciones/topics/pins ✅. **Visibilidad cerrada por Claude: públicos quedan EXACTAMENTE 7** (Kleeders2002, PharmaMonitor×3, VividStudio, AkahlClub, Akahl-Cataloge); 14 privados (9 pasados a privado ese día: landingpage.github.io, LoMejorParaMiNovia, VividStudioBazar, Alcancia, Proyecto_Grupo6, grupo6, pdos, p2, Entrega-Final-Desarrollo-Admin). gh CLI v2.108 instalado y autenticado (Kleeders2002). **Faltan:** READMEs internos de PharmaMonitor{API,Web,App} (los redacta Claude), confirmar "Block command line pushes" en Settings→Emails, permiso de Akahl para sus repos públicos. Seguridad: 9 repos escaneados sin secretos (26-oct); commits firman como Kleeders Ortiz + noreply desde esa fecha.
 
 ## 8. Correo profesional
 

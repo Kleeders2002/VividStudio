@@ -1,18 +1,21 @@
 # GitHub Profile Setup — Guía completa de ejecución (26-oct-2026)
 
-> ⚡ **AUDITORÍA REAL (19-dic-2026, vía API pública de GitHub):** la guía está
-> ~80% ejecutada — perfil (name/bio/location/blog) ✅ · avatar headshot ✅ ·
-> repo Kleeders2002/Kleeders2002 con README ✅ (versión mejorada) ·
-> descripciones+topics en 6 repos ✅ · homepages Vercel ✅.
-> **FALTAN:** (1) READMEs internos — PharmaMonitorAPI sin README, App sin README
-> (default branch: `master`), Web con el default de CRA → los redacta y pushea
-> Claude; (2) **PINS** → navegador: PharmaMonitorAPI/Web/App + VividStudio +
-> AkahlClub (⚠️ el repo "PharmaMonitor" del paso 4 NO existe — 404, sáltalo);
-> (3) Settings→Emails: confirmar "Block command line pushes" ON; (4) permiso
-> WhatsApp de Akahl (Club/Catalogue ya están PÚBLICOS).
-> Ya no hace falta instalar gh CLI — lo único API-only que quedaba eran los pins
-> (2 min de navegador). Pre-requisito original: auditoría de seguridad ✅
-> (9 repos limpios, cero secretos — verificado 26-oct).
+> ⚡ **AUDITORÍA + EJECUCIÓN (19-dic-2026, gh CLI autenticado):**
+> - **VISIBILIDAD APLICADA POR CLAUDE:** 9 repos pasados a privado (landingpage.github.io,
+>   LoMejorParaMiNovia, VividStudioBazar, Alcancia, Proyecto_Grupo6, grupo6, pdos, p2,
+>   Entrega-Final-Desarrollo-Admin). **Públicos quedan EXACTAMENTE 7:** Kleeders2002 ·
+>   PharmaMonitorAPI/Web/App · VividStudio · AkahlClub · Akahl-Cataloge.
+> - **PINS ✅ ya estaban configurados** (API → Web → App → VividStudio → AkahlClub →
+>   Akahl-Cataloge) — verificado por GraphQL. Nota: `pinItem` NO existe en la API.
+> - gh CLI instalado (v2.108, winget) + autenticado como Kleeders2002 (token con
+>   refresh automático; expira en 8h pero se renueva solo).
+> - Dato: repo `PharmaMonitor` (meta) EXISTE pero privado → no pineable, irrelevante.
+> - **FALTAN:** (1) READMEs internos — PharmaMonitorAPI sin README, App sin README
+>   (branch `master`), Web con default de CRA → los redacta y pushea Claude;
+>   (2) Settings→Emails: confirmar "Block command line pushes" ON;
+>   (3) permiso WhatsApp de Akahl (Club/Cataloge públicos).
+> - Pre-requisito original: auditoría de seguridad ✅ (9 repos limpios, cero
+>   secretos — verificado 26-oct).
 
 ---
 
